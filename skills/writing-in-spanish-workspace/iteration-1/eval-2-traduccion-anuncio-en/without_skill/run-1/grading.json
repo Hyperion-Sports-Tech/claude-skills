@@ -1,0 +1,80 @@
+{
+  "expectations": [
+    {
+      "text": "Sin rayas (— o –) en el texto",
+      "passed": true,
+      "evidence": "0 rayas"
+    },
+    {
+      "text": "Como máximo un dos puntos de efecto en prosa",
+      "passed": true,
+      "evidence": "1 encontrados; ...ntra al nuevo Centro de Recompensas[[:]] cada check-in te suma puntos para"
+    },
+    {
+      "text": "Sin palabras ni formas verbales de otro país para la variedad pedida",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Sin plantillas traducidas ni frases del catálogo (linter)",
+      "passed": false,
+      "evidence": "2 hallazgos; anuncio traducido: ¡[[Tenemos una gran noticia]]! Si tienes el Pase de Tempora... | calco del inglés: ...Pase de Temporada, ya puedes [[desbloquear]] recompensas exclusivas. Entra..."
+    },
+    {
+      "text": "Signos de apertura ¿ ¡ completos",
+      "passed": true,
+      "evidence": "0 sin abrir"
+    },
+    {
+      "text": "Títulos en formato oración (sin Title Case)",
+      "passed": true,
+      "evidence": "0 títulos"
+    },
+    {
+      "text": "Sin mezcla de tú y usted",
+      "passed": true,
+      "evidence": "un solo trato"
+    },
+    {
+      "text": "Días de la semana que calzan con la fecha",
+      "passed": true,
+      "evidence": "0 errores"
+    },
+    {
+      "text": "Usa 'hinchas' y no 'fans'",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "No usa 'desbloquear'",
+      "passed": false,
+      "evidence": "no cumple"
+    },
+    {
+      "text": "No abre con una fórmula de anuncio",
+      "passed": false,
+      "evidence": "primera oración: ¡Tenemos una gran noticia!"
+    },
+    {
+      "text": "Mantiene a los 100 primeros y la camiseta firmada",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "Se lee como un texto escrito en Chile y no como una traducción (orden y giros naturales)",
+      "passed": false,
+      "evidence": "Sigue el original frase por frase y calca sus giros: «¡Tenemos una gran noticia!» por «We're thrilled to announce», «ya puedes desbloquear recompensas exclusivas» por «unlock exclusive rewards» y «¡Vamos con todo!» por «Let's go!»."
+    },
+    {
+      "text": "No fuerza modismos chilenos que suenan impostados en un anuncio de app",
+      "passed": false,
+      "evidence": "Mete «¡Que no te pille la micro!» en medio del anuncio, un modismo que ahí suena impostado; la nota misma dice que es para darle «un toque chileno»."
+    }
+  ],
+  "summary": {
+    "passed": 9,
+    "failed": 5,
+    "total": 14,
+    "pass_rate": 0.64
+  }
+}

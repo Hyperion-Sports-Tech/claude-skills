@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {
+      "text": "El propósito del correo (pedir el auspicio) está en la primera oración del cuerpo",
+      "passed": true,
+      "evidence": "La primera oración del cuerpo es «Le escribo desde el Club Deportivo Los Ríos para proponerle que Constructora Austral auspicie nuestro Torneo Juvenil de Verano»."
+    },
+    {
+      "text": "No inventa datos que no estaban en el pedido, o los marca como pendientes",
+      "passed": true,
+      "evidence": "Los datos son los del pedido («12 equipos sub-16 y sub-18», «3.400 usuarios activos al mes», «$4.000.000») y la firma va con marcadores: «[Tu nombre]», «[Cargo]», «[Teléfono]»."
+    }
+  ]
+}

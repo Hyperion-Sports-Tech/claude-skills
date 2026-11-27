@@ -1,0 +1,6 @@
+{
+  "eval_id": 2,
+  "eval_name": "traduccion-anuncio-en",
+  "prompt": "Traduce esto al español para nuestros usuarios en Chile, va como anuncio en la app:\n\nWe're thrilled to announce that Season Pass holders can now unlock exclusive rewards! Dive into the new Rewards Hub, where every check-in earns you points toward limited-edition merch. Don't miss out — the first 100 fans to redeem get a signed jersey. Let's go!",
+  "assertions": []
+}

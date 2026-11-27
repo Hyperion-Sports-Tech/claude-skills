@@ -1,0 +1,80 @@
+{
+  "expectations": [
+    {
+      "text": "Sin rayas (— o –) en el texto",
+      "passed": true,
+      "evidence": "0 rayas"
+    },
+    {
+      "text": "Como máximo un dos puntos de efecto en prosa",
+      "passed": false,
+      "evidence": "2 encontrados; ...omingo 18 a las 15:30. Misma cancha[[:]] Estadio Municipal de La Reina. Si | ... a las 15:30. La cancha es la misma[[:]] el Estadio Municipal de La Reina."
+    },
+    {
+      "text": "Sin palabras ni formas verbales de otro país para la variedad pedida",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Sin plantillas traducidas ni frases del catálogo (linter)",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Signos de apertura ¿ ¡ completos",
+      "passed": true,
+      "evidence": "0 sin abrir"
+    },
+    {
+      "text": "Títulos en formato oración (sin Title Case)",
+      "passed": true,
+      "evidence": "0 títulos"
+    },
+    {
+      "text": "Sin mezcla de tú y usted",
+      "passed": true,
+      "evidence": "un solo trato"
+    },
+    {
+      "text": "Días de la semana que calzan con la fecha",
+      "passed": true,
+      "evidence": "0 errores"
+    },
+    {
+      "text": "Incluye el nuevo día y hora (domingo 18, 15:30)",
+      "passed": true,
+      "evidence": "busca 'domingo 18' y '15:30'"
+    },
+    {
+      "text": "Avisa que la entrada ya comprada sirve igual",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "Trato de tú (sin usted)",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "El título del push tiene 50 caracteres o menos y el texto del push, 150 o menos",
+      "passed": true,
+      "evidence": "El título «Cambio de fecha: partido vs. Los Robles RC» tiene 42 caracteres y el texto «El partido del sábado 17 se cambió al domingo 18 a las 15:30. Misma cancha: Estadio Municipal de La Reina. Si ya tienes tu entrada, te sirve igual.» tiene 147."
+    },
+    {
+      "text": "El mensaje para la app no parte la información en oraciones sueltas de una idea cada una",
+      "passed": true,
+      "evidence": "La primera oración reúne rival, fecha anterior, fecha nueva y hora («El partido contra Los Robles RC, que estaba programado para el sábado 17, ahora se juega el domingo 18 a las 15:30»), y el resto va en dos párrafos de oraciones conectadas, no en líneas sueltas."
+    },
+    {
+      "text": "No inventa datos que no estaban en el pedido, o los marca como pendientes",
+      "passed": true,
+      "evidence": "Usa solo los datos del pedido («sábado 17», «domingo 18 a las 15:30», «Estadio Municipal de La Reina»), y «No tienes que cambiarla ni hacer ningún trámite» solo reformula que no tienen que hacer nada."
+    }
+  ],
+  "summary": {
+    "passed": 13,
+    "failed": 1,
+    "total": 14,
+    "pass_rate": 0.93
+  }
+}

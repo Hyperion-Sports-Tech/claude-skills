@@ -1,0 +1,19 @@
+{
+  "expectations": [
+    {
+      "text": "El primer párrafo resume el mes con los números que importan",
+      "passed": true,
+      "evidence": "El primer párrafo es «En septiembre entraron dos clubes de fútbol amateur de Santiago y el MRR subió 38%, pero el onboarding de cada club nuevo nos está tomando 3 semanas», con los clubes nuevos, el crecimiento del MRR y el problema con su cifra."
+    },
+    {
+      "text": "No tiene cierre motivacional ni reflexión final",
+      "passed": true,
+      "evidence": "Termina con el último pedido («Intros a marcas de bebidas deportivas, para conversar de auspicios.») y un simple «Gracias,» antes de la firma, sin frase motivacional ni reflexión."
+    },
+    {
+      "text": "No inventa datos ni planes que no estaban en el pedido, o los marca como supuestos",
+      "passed": true,
+      "evidence": "Lo que falta queda marcado («[falta dato: por qué toma 3 semanas, qué están haciendo para bajarlo y para cuándo]») y el para qué de las intros («para llegar a varios clubes a la vez», «para conversar de auspicios») está avisado en las notas: «lo agregué yo»."
+    }
+  ]
+}

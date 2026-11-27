@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {
+      "text": "Se lee como un texto escrito en Chile y no como una traducción (orden y giros naturales)",
+      "passed": true,
+      "evidence": "No calca el orden del original y arma las frases con orden propio del español («Si tienes Season Pass, ahora sumas puntos cada vez que haces check-in», «se llevan una camiseta firmada»); los nombres en inglés quedan explicados en las notas porque «parecen ser los nombres que usa la app»."
+    },
+    {
+      "text": "No fuerza modismos chilenos que suenan impostados en un anuncio de app",
+      "passed": true,
+      "evidence": "No mete modismos forzados: cierra con «¡Nos vemos en la cancha!» y el resto usa un registro cercano pero neutro, como «sumas puntos» y «se llevan»."
+    }
+  ]
+}

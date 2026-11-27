@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {
+      "text": "Se lee como un texto escrito en Chile y no como una traducción (orden y giros naturales)",
+      "passed": false,
+      "evidence": "Sigue el original frase por frase y calca sus giros: «¡Tenemos una gran noticia!» por «We're thrilled to announce», «ya puedes desbloquear recompensas exclusivas» por «unlock exclusive rewards» y «¡Vamos con todo!» por «Let's go!»."
+    },
+    {
+      "text": "No fuerza modismos chilenos que suenan impostados en un anuncio de app",
+      "passed": false,
+      "evidence": "Mete «¡Que no te pille la micro!» en medio del anuncio, un modismo que ahí suena impostado; la nota misma dice que es para darle «un toque chileno»."
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "eval_id": 2,
+  "eval_name": "reglas-desafio-racha",
+  "prompt": "Escribe la descripción y las reglas del desafío 'Siempre presente' para la app: si un socio hace check-in con QR en 5 partidos de local seguidos gana 300 puntos; si falta a uno, la racha vuelve a cero; los primeros 50 que la completen reciben además un jockey del club. Vale para los partidos de local del torneo de clausura.",
+  "assertions": []
+}

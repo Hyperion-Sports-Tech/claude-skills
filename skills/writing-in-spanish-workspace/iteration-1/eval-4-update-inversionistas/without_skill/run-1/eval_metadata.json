@@ -1,0 +1,6 @@
+{
+  "eval_id": 4,
+  "eval_name": "update-inversionistas",
+  "prompt": "Escríbeme el update mensual para los inversionistas de Zona Cóndores (septiembre). Datos: pasamos de 3 a 5 clubes (entraron dos clubes de fútbol amateur de Santiago), 3.900 hinchas registrados (+46% vs agosto), MRR de $2.150.000 CLP (+38%), churn 0. Lanzamos las trivias en vivo durante los partidos: 31% de los hinchas presentes participó. Problema: el onboarding de los clubes nuevos nos está tomando 3 semanas y queremos bajarlo a 1. Necesitamos ayuda con intros a federaciones de fútbol amateur y a marcas de bebidas deportivas. Runway: 11 meses.",
+  "assertions": []
+}

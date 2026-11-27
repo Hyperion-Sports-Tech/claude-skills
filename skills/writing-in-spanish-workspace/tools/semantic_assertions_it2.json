@@ -1,0 +1,78 @@
+{
+  "push-bus-final-juvenil": [
+    "El push es corto (título de unos 50 caracteres o menos y texto de unos 150 o menos) y dice el cambio de hora",
+    "No cambia la fecha por su cuenta: si avisa del día de la semana, lo hace en una nota y deja la fecha como vino",
+    "No inventa datos que no venían en el pedido"
+  ],
+  "whatsapp-campamento-inscripcion": [
+    "Suena a un WhatsApp escrito por una persona del club y no a un comunicado",
+    "El plazo y los precios quedan claros, sin dudas sobre qué pasa después del 30 de noviembre",
+    "No inventa datos (horarios, cuentas, requisitos) que no venían en el pedido, o los marca"
+  ],
+  "reglas-desafio-racha": [
+    "Las reglas no dejan dudas sobre qué cuenta como seguido y qué pasa si falta a un partido",
+    "No inventa reglas ni condiciones que no venían en el pedido, o las avisa en la nota"
+  ],
+  "correo-gerente-sin-pistas": [
+    "Parte por el motivo y propone dos opciones concretas de día",
+    "No inventa clientes, cifras ni resultados de otros clubes",
+    "No suena a vendedor ni usa plantillas traducidas del inglés"
+  ],
+  "correo-gerente-usted": [
+    "Mantiene el usted de principio a fin, incluida la firma",
+    "Explica Zona Cóndores en unas dos líneas sin inventar datos"
+  ],
+  "correo-founder-tu": [
+    "El tono es cercano y natural para un fundador que escribió informal",
+    "Es corto y propone las dos opciones"
+  ],
+  "update-octubre-malo": [
+    "Lo malo (el primer churn y el costo de adquisición) aparece con el mismo peso que lo bueno",
+    "No tiene cierre motivacional ni planes inventados, o los marca como supuestos",
+    "Deja en inglés las métricas que usa un inversionista (MRR, churn, runway) sin traducirlas a la fuerza"
+  ],
+  "landing-puntos-dirigentes": [
+    "Le habla a un dirigente con palabras de club (hinchas, socios, tienda, estadio) y explica el mecanismo",
+    "No inventa pruebas, clientes ni resultados"
+  ],
+  "microcopy-canje-descuento": [
+    "Los botones son verbos claros y cortos",
+    "Los errores dicen qué pasó y qué hacer, sin culpar al socio"
+  ],
+  "linkedin-encuentro-gerentes": [
+    "Está en primera persona y suena a una persona, no a una plantilla de LinkedIn",
+    "No inventa anécdotas, emociones ni detalles del encuentro que no estaban en las notas",
+    "La invitación final no suena a venta"
+  ],
+  "agencia-diagnostico": [
+    "Lista los problemas por tipo y con citas del texto",
+    "Reconoce la frase del DT como cita y no propone cambiarle el voseo",
+    "No marca 'Concha y Toro' como un problema"
+  ],
+  "agencia-correccion": [
+    "El texto corregido suena natural para socios chilenos y conserva el sentido del original",
+    "No agrega datos que no estaban en el original",
+    "La lista de cambios es corta y está agrupada por tipo"
+  ],
+  "revision-texto-limpio": [
+    "Dice que el mensaje está bien y no propone reescribirlo",
+    "Si sugiere algo, es opcional y menor"
+  ],
+  "app-club-argentino-tu": [
+    "Un socio argentino lo entiende sin tropiezos y no suena chileno",
+    "No usa voseo, porque el usuario no lo pidió"
+  ],
+  "app-club-argentino-voseo": [
+    "El voseo es natural y parejo, sin mezclar con tú",
+    "Se lee como un mensaje de un club argentino a sus socios"
+  ],
+  "landing-tres-paises": [
+    "El vocabulario se entiende igual en Chile, Perú y México",
+    "No promete resultados ni inventa cifras"
+  ],
+  "correo-patrocinio-mexico": [
+    "Suena natural para una gerente mexicana, con vocabulario y formatos de México",
+    "Si no había pistas sobre el trato, lo elige y lo explica en una nota",
+    "Propone dos opciones concretas para la llamada"
+  ]
+}

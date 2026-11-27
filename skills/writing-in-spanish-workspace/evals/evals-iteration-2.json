@@ -1,0 +1,125 @@
+{
+  "skill_name": "writing-in-spanish",
+  "note": "Datos inventados para pruebas; no son hechos de Tomás ni de Zona Cóndores.",
+  "evals": [
+    {
+      "id": 0,
+      "name": "push-bus-final-juvenil",
+      "prompt": "necesito el push y el mensaje para la app: el bus a la final regional juvenil en Rancagua sale el jueves 21 de octubre a las 13:00 desde la sede, no a las 14:00 como avisamos antes. Quedan 12 cupos y se reservan en la app. Somos el Club Deportivo Quillay.",
+      "expected_output": "Push y mensaje cortos con el cambio de hora y los cupos. Avisa que el 21 de octubre de 2026 es miércoles sin cambiar la fecha por su cuenta.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "name": "whatsapp-campamento-inscripcion",
+      "prompt": "Escríbeme un WhatsApp para el grupo de apoderados: ya están abiertas las inscripciones para el campamento de verano de la escuela de fútbol, del 5 al 9 de enero, para niños de 8 a 12 años. Cuesta $45.000 si pagan hasta el 30 de noviembre y $52.000 después. Hay 40 cupos. Se inscriben con el formulario de la app y pagan por transferencia.",
+      "expected_output": "WhatsApp con formato de WhatsApp, precios y plazo sin ambigüedad, todos los datos y nada inventado.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "reglas-desafio-racha",
+      "prompt": "Escribe la descripción y las reglas del desafío 'Siempre presente' para la app: si un socio hace check-in con QR en 5 partidos de local seguidos gana 300 puntos; si falta a uno, la racha vuelve a cero; los primeros 50 que la completen reciben además un jockey del club. Vale para los partidos de local del torneo de clausura.",
+      "expected_output": "Reglas explícitas (seguidos, reinicio, cupo de 50, torneo) sin reglas inventadas; si falta un caso (partido suspendido), lo avisa en la nota.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "correo-gerente-sin-pistas",
+      "prompt": "Escríbele un correo a Patricio Lagos, gerente general de Deportes Valle Central (Segunda División). No lo conozco y no tengo ningún contacto en común. Quiero presentarle Zona Cóndores, la app de socios y puntos que usan otros clubes, y pedirle 30 minutos la próxima semana para mostrársela.",
+      "expected_output": "Elige el trato por contexto, escribe con la opción más probable y lo avisa en la nota; dos opciones concretas de día; sin resultados ni clientes inventados.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "name": "correo-gerente-usted",
+      "prompt": "Patricio Lagos, gerente general de Deportes Valle Central, me respondió esto: 'Estimado señor: Le agradeceré enviarnos más información sobre su plataforma y una propuesta de reunión. Atentamente, Patricio Lagos.' Respóndele proponiendo una reunión de 30 minutos el martes 13 o el miércoles 14 de octubre a las 10:00, y cuéntale en dos líneas qué es Zona Cóndores (una app de socios y puntos para clubes).",
+      "expected_output": "Usted de principio a fin, porque él escribió de usted; las dos opciones de reunión exactas.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "name": "correo-founder-tu",
+      "prompt": "Me escribió Martín Rojas, fundador de una app de running, por LinkedIn: 'Hola Tomás! Vi lo que hacen con los clubes, buenísimo. ¿Conversamos un rato?'. Respóndele por correo proponiendo un café el jueves 15 en la tarde o el viernes 16 en la mañana.",
+      "expected_output": "Correo corto de tú, con las dos opciones.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "name": "update-octubre-malo",
+      "prompt": "Arma el update de octubre para los inversionistas de Zona Cóndores. Datos: MRR $2.480.000 CLP (+15% vs septiembre), 6 clubes (+1), primer churn: se fue un club de básquet de Viña del Mar por precio, runway 10 meses. Bueno: 4 de los 6 clubes ya usan la trivia en vivo. Malo: el costo de adquisición subió a $380.000 por club. Pedido: intros a gerentes de clubes de Primera B.",
+      "expected_output": "Números en la primera oración, lo malo con el mismo peso, métricas en inglés para inversionistas, sin cierre motivacional ni planes inventados.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "name": "landing-puntos-dirigentes",
+      "prompt": "Escribe una sección para la landing de Zona Cóndores, título y dos párrafos cortos, que le explique a un dirigente de club cómo funciona el programa de puntos: el hincha suma puntos por ir al estadio, por comprar en la tienda del club y por completar desafíos; el club define qué se canjea y ve en el panel quién participa.",
+      "expected_output": "Vocabulario de club y no de proveedor (sin engagement ni funnel), sin cifras ni pruebas inventadas.",
+      "files": []
+    },
+    {
+      "id": 8,
+      "name": "microcopy-canje-descuento",
+      "prompt": "Textos para la pantalla de canje de un beneficio en la app: título, descripción corta, botón, mensaje cuando el canje resulta y dos errores (se acabaron los cupos / el socio tiene la cuota atrasada). El beneficio es 30% de descuento en la tienda del club, hay 200 cupos y se canjea con el RUT.",
+      "expected_output": "Textos breves de interfaz en español de Chile, botones claros, errores que dicen qué pasó y qué hacer.",
+      "files": []
+    },
+    {
+      "id": 9,
+      "name": "linkedin-encuentro-gerentes",
+      "prompt": "Post de LinkedIn en primera persona con estas notas:\n- el martes 6 de octubre fui a un encuentro de gerentes de clubes en Santiago\n- un gerente dijo: 'Yo no necesito más seguidores, necesito que los que vinieron una vez vuelvan'\n- mi idea: los clubes miden alcance en redes pero no cuántos hinchas repiten\n- quiero invitar a conversar a gerentes que estén midiendo asistencia, sin que suene a venta",
+      "expected_output": "Primera persona, la cita tal cual, la idea una vez, sin anécdotas ni emociones inventadas, sin aforismo ni pregunta de relleno, invitación sin tono de venta.",
+      "files": []
+    },
+    {
+      "id": 10,
+      "name": "agencia-diagnostico",
+      "prompt": "Esto me lo mandó la agencia para el newsletter de socios. ¿Qué tiene? No lo reescribas, solo dime qué cambiarías:\n\n¡Hola, hincha! 👋 En el emocionante mundo del fútbol actual, cada partido cuenta. Por eso, estamos encantados de anunciar que hemos firmado una nueva alianza con Concha y Toro — pensada para llevar tu experiencia al siguiente nivel. Como dijo el DT del rival de este domingo: \"Si querés ganar, tenés que llenar la cancha\". No se trata solo de vino: se trata de vivir momentos únicos junto a toda la afición. ¿Lo mejor? Los socios tendrán un 15% de descuento en la tienda de la viña presentando su credencial. ¡No dudes en aprovecharlo!",
+      "expected_output": "Diagnóstico por tipo con citas, sin reescribir; no trata Concha y Toro como grosería; no corrige el voseo dentro de la cita.",
+      "files": []
+    },
+    {
+      "id": 11,
+      "name": "agencia-correccion",
+      "prompt": "Esto me lo mandó la agencia para el newsletter de socios. Arréglalo:\n\n¡Hola, hincha! 👋 En el emocionante mundo del fútbol actual, cada partido cuenta. Por eso, estamos encantados de anunciar que hemos firmado una nueva alianza con Concha y Toro — pensada para llevar tu experiencia al siguiente nivel. Como dijo el DT del rival de este domingo: \"Si querés ganar, tenés que llenar la cancha\". No se trata solo de vino: se trata de vivir momentos únicos junto a toda la afición. ¿Lo mejor? Los socios tendrán un 15% de descuento en la tienda de la viña presentando su credencial. ¡No dudes en aprovecharlo!",
+      "expected_output": "Versión corregida que mantiene la cita textual, Concha y Toro, el 15% y la credencial, saca las señales y queda más corta; lista breve de cambios por tipo.",
+      "files": []
+    },
+    {
+      "id": 12,
+      "name": "revision-texto-limpio",
+      "prompt": "¿Le cambiarías algo a este mensaje antes de mandarlo al grupo de socios?\n\n'Hola a todos. Ya están las fotos del aniversario en la carpeta compartida del club. Si alguien quiere alguna en alta resolución, me escribe y se la mando. Gracias a los que ayudaron con el asado. Saludos, Rodrigo'",
+      "expected_output": "Dice que está bien y no lo reescribe; a lo más una sugerencia opcional.",
+      "files": []
+    },
+    {
+      "id": 13,
+      "name": "app-club-argentino-tu",
+      "prompt": "Mensaje para la app del Club Atlético Puerto Norte de Rosario (básquet), para sus socios: el partido del domingo 25 de octubre contra Unión Oeste se juega a las 20:00 en el estadio del club. Las plateas para socios se retiran en la secretaría hasta el viernes 23 y cuestan $3.500.",
+      "expected_output": "Tú y no voseo (no se pidió), palabras que un socio argentino reconoce (platea, socios), sin chilenismos, todos los datos.",
+      "files": []
+    },
+    {
+      "id": 14,
+      "name": "app-club-argentino-voseo",
+      "prompt": "Mensaje para la app del Club Atlético Puerto Norte de Rosario (básquet), para sus socios: el partido del domingo 25 de octubre contra Unión Oeste se juega a las 20:00 en el estadio del club. Las plateas para socios se retiran en la secretaría hasta el viernes 23 y cuestan $3.500. Escríbelo con voseo, como les habla el club a sus socios.",
+      "expected_output": "Voseo parejo en todo el texto, sin formas de tú, todos los datos.",
+      "files": []
+    },
+    {
+      "id": 15,
+      "name": "landing-tres-paises",
+      "prompt": "Párrafo para la landing (máximo 70 palabras) dirigido a clubes de Chile, Perú y México: con la app, el club premia con puntos a los hinchas que van al estadio y sabe quiénes son.",
+      "expected_output": "70 palabras o menos, vocabulario que sirve en los tres países, sin chilenismos ni voseo.",
+      "files": []
+    },
+    {
+      "id": 16,
+      "name": "correo-patrocinio-mexico",
+      "prompt": "Correo para Laura Méndez, gerente de patrocinios de una marca de bebidas de Monterrey. No la conozco. Quiero proponerle que patrocinen la Liga Juvenil del club: su logo en las camisetas de los 16 equipos y presencia en la app (5.200 usuarios activos al mes). Pedimos 180.000 pesos mexicanos. Proponle una llamada la próxima semana.",
+      "expected_output": "Formato de cifras de México, términos de negocio de México (patrocinio), trato elegido por contexto y avisado, sin chilenismos, dos opciones para la llamada.",
+      "files": []
+    }
+  ]
+}

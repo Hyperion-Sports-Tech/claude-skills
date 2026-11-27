@@ -1,0 +1,6 @@
+{
+  "eval_id": 0,
+  "eval_name": "push-cambio-partido",
+  "prompt": "oye necesito el texto del push y el mensaje para la app avisándoles a los socios que el partido contra Los Robles RC del sábado 17 se cambió al domingo 18 a las 15:30. Misma cancha (Estadio Municipal de La Reina). Los que ya compraron entrada no tienen que hacer nada, les sirve igual. Somos el Club Deportivo Andino, de rugby.",
+  "assertions": []
+}

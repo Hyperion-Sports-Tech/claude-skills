@@ -1,0 +1,54 @@
+{
+  "skill_name": "redaccion-espanol",
+  "evals": [
+    {
+      "id": 1,
+      "name": "correo-primer-contacto-club",
+      "prompt": "escríbeme un correo para Rodrigo Fuentes, gerente general de Unión Cordillera (club de Primera B). Lo conocí el martes en un seminario de gestión deportiva, hablamos 10 minutos. Me contó que tienen unos 1.800 abonados, que la ticketera no les pasa los datos de quién compra y que para la campaña de abonos de verano parten de cero todos los años. Quiero proponerle una reunión de 30 minutos la próxima semana para mostrarle la plataforma de socios que hicimos para Chile Rugby (Zona Cóndores). No lo conozco más que eso. Que no suene a vendedor.",
+      "expected_output": "Correo corto en español de Chile, de tú, que parte por lo que Rodrigo contó, propone la reunión con opciones concretas y cierra como se cierra un correo acá. Sin calcos de apertura ni de cierre, sin vocabulario inflado, sin rayas.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "post-linkedin-desde-notas",
+      "prompt": "Necesito un post de LinkedIn con estas notas del WFS Madrid. Primera persona, mi voz, en español.\n\n- estuve 2 días (15 y 16 de septiembre)\n- lo que más me quedó: el gerente de un club de básquet español dijo \"no son 20.000 euros, son 500 camisetas\" -> hay que hablarle al club en sus unidades, no en las nuestras\n- la charla de LaLiga sobre lo que pasa más allá de los 90 minutos -> el club como empresa de contenido y comunidad\n- mi tesis: los clubes saben cuántos hinchas tienen pero no quiénes son\n- en Chile esto está todavía más atrás, casi nadie tiene a alguien a cargo del hincha\n- quiero terminar invitando a conversar a gente de clubes chilenos, sin que suene a pitch",
+      "expected_output": "Post en primera persona, en español de Chile, que parte por un hecho o una escena, dice la tesis una sola vez, usa la cita de las camisetas, no inventa anécdotas ni sentimientos, no trae muralla de hashtags ni emojis como viñetas, y no termina en moraleja ni en pregunta de relleno.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "traduccion-copy-web",
+      "prompt": "Translate this to Spanish for the \"Qué hacemos\" page of our site. The reader is the general manager of a mid-size Chilean football club. Max 80 words.\n\n\"With our platform, your fans become identified and reachable. Same sources — search, ads, social — but now a share of them land in your own platform, where you can understand fan behavior, segment your audience and personalize the experience. This lets you deepen the relationship, upsell, and build loyalty. And when you sit down with a sponsor, you bring stronger data: not just reach and views, but who your fans are and what they do.\"",
+      "expected_output": "Copy en español de Chile, de tú, de 80 palabras o menos, pensado en español y no traducido frase por frase: hincha, socios, sponsors o auspiciadores, sin 'te permite' en cadena, sin 'no solo… sino', sin raya, sin 'desbloquear', 'potenciar' ni 'experiencia personalizada' de relleno.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "name": "nota-para-hinchas-rugby",
+      "prompt": "Nota para La Tribuna (Zona Cóndores) anunciando el partido. Datos: Cóndores vs Uruguay, sábado 14 de noviembre, 16:00, en el CARR de La Reina. Es el último partido del año en casa. Entradas desde $8.000, los socios ZC tienen 20% de descuento con su RUT. Se transmite por streaming para los que no puedan ir. En la app hay un desafío de predicción del resultado, y entre los que acierten se sortea una camiseta firmada por el plantel. Unas 200 palabras.",
+      "expected_output": "Nota de unas 200 palabras, de tú o de ustedes, con vocabulario de rugby chileno (try, scrum, tackle, plantel, hinchas, cancha), todos los datos prácticos completos y fáciles de encontrar, entusiasmo medido con signos de apertura, sin 'afición', 'ensayo' ni 'reto', y sin moraleja final.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "name": "revision-texto-de-agencia",
+      "prompt": "esto me lo mandó la agencia para el newsletter de socios. suena raro pero no sé decir qué es. arréglalo y dime qué tenía\n\n\"¡Hola, cóndor! 🏉 En el vertiginoso mundo del rugby actual, cada jornada cuenta. Por eso, estamos emocionados de anunciar que hemos lanzado nuevos retos en la aplicación — pensados para llevar tu pasión al siguiente nivel. No se trata solo de sumar puntos: se trata de vivir una experiencia única junto a toda la afición. Puedes descargar la app en tu móvil, introducir tu código de socio y empezar a disfrutar de ventajas exclusivas. ¿Lo mejor? Los tres primeros clasificados ganarán una equipación oficial firmada por la plantilla. ¡No dudes en participar y a por el ensayo de la victoria!\"",
+      "expected_output": "Versión corregida en español de Chile más una lista corta de lo que tenía, agrupada por tipo y con lo más grave primero: español de España (retos, afición, móvil, introducir, clasificados, equipación, plantilla, a por, ensayo, hemos lanzado), calcos (emocionados de anunciar, siguiente nivel, no dudes en), apertura de plantilla, raya, contraste 'no se trata solo de', pregunta que se contesta sola. No inventa datos que el original no tenía.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "name": "correo-lectora-argentina",
+      "prompt": "Correo para Martina Sosa, gerenta de marketing de la Unión de Rugby del Litoral (Argentina). Nos presentó Pablo, un amigo en común, por WhatsApp la semana pasada. Tienen 40 clubes afiliados y están pensando en un programa de socios para la unión. Cuéntale en tres líneas qué hicimos con Chile Rugby y proponle una videollamada el miércoles o el jueves. Ella es argentina.",
+      "expected_output": "Correo de tú, escrito como lo escribiría un chileno a una argentina: sin voseo imitado (nada de 'contame', 'tenés', 'vos'), sin chilenismos que no viajan ('al tiro', 'la pega', 'quedamos de'), con términos que se entienden en Argentina, propuesta de videollamada con las dos opciones y, si corresponde, una nota sobre el huso horario o los términos adaptados.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "name": "microcopy-canje-de-beneficios",
+      "prompt": "textos para la pantalla de canje de un beneficio en Zona Cóndores: título, descripción corta, botón, mensaje cuando el canje resulta, error cuando ya no quedan cupos y error cuando el socio tiene la cuota atrasada. El beneficio es 2x1 en entradas para el próximo partido de local, 100 cupos, se canjea con el RUT.",
+      "expected_output": "Textos breves de interfaz en español de Chile: imperativo de tú, botones en infinitivo o verbo corto, 'cupos', 'canjear', 'RUT', 'cuota', 'de local'. Errores que dicen qué pasó y qué hacer. Sin 'introduce', 'pulsa', 'plazas', 'reto', ni signos de exclamación de más.",
+      "files": []
+    }
+  ]
+}

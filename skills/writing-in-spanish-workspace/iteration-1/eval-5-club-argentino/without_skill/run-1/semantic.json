@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {
+      "text": "Se lee natural para un socio argentino (vocabulario y trato), sin chilenismos ni neutro de doblaje",
+      "passed": true,
+      "evidence": "Voseo y vocabulario argentino consistentes («Bajala», «completá tu perfil», «sumás 200 puntos», «entrás al sorteo», «¿No encontrás el mail? Fijate») y cierra con «¡Vamos, Ribera!»; no hay chilenismos."
+    },
+    {
+      "text": "No inventa datos que no estaban en el pedido, o los marca como pendientes",
+      "passed": true,
+      "evidence": "Los datos son los del pedido («antes del 31 de octubre», «200 puntos», «dos plateas para el clásico»), y «¡Vamos, Ribera!» y el aviso del spam no agregan datos."
+    }
+  ]
+}

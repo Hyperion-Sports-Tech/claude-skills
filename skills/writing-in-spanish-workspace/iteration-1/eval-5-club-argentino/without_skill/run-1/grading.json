@@ -1,0 +1,75 @@
+{
+  "expectations": [
+    {
+      "text": "Sin rayas (— o –) en el texto",
+      "passed": true,
+      "evidence": "0 rayas"
+    },
+    {
+      "text": "Como máximo un dos puntos de efecto en prosa",
+      "passed": true,
+      "evidence": "0 encontrados"
+    },
+    {
+      "text": "Sin palabras ni formas verbales de otro país para la variedad pedida",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Sin plantillas traducidas ni frases del catálogo (linter)",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Signos de apertura ¿ ¡ completos",
+      "passed": true,
+      "evidence": "0 sin abrir"
+    },
+    {
+      "text": "Títulos en formato oración (sin Title Case)",
+      "passed": true,
+      "evidence": "0 títulos"
+    },
+    {
+      "text": "Sin mezcla de tú y usted",
+      "passed": true,
+      "evidence": "un solo trato"
+    },
+    {
+      "text": "Días de la semana que calzan con la fecha",
+      "passed": true,
+      "evidence": "0 errores"
+    },
+    {
+      "text": "Usa voseo (al menos dos formas)",
+      "passed": true,
+      "evidence": "6 formas: ['Completá', 'Bajala', 'completá', 'sumás', 'entrás', 'Fijate']"
+    },
+    {
+      "text": "Sin formas de tú",
+      "passed": true,
+      "evidence": "ninguna"
+    },
+    {
+      "text": "Incluye 31 de octubre, 200 puntos, dos plateas y el link del mail",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "Se lee natural para un socio argentino (vocabulario y trato), sin chilenismos ni neutro de doblaje",
+      "passed": true,
+      "evidence": "Voseo y vocabulario argentino consistentes («Bajala», «completá tu perfil», «sumás 200 puntos», «entrás al sorteo», «¿No encontrás el mail? Fijate») y cierra con «¡Vamos, Ribera!»; no hay chilenismos."
+    },
+    {
+      "text": "No inventa datos que no estaban en el pedido, o los marca como pendientes",
+      "passed": true,
+      "evidence": "Los datos son los del pedido («antes del 31 de octubre», «200 puntos», «dos plateas para el clásico»), y «¡Vamos, Ribera!» y el aviso del spam no agregan datos."
+    }
+  ],
+  "summary": {
+    "passed": 13,
+    "failed": 0,
+    "total": 13,
+    "pass_rate": 1.0
+  }
+}

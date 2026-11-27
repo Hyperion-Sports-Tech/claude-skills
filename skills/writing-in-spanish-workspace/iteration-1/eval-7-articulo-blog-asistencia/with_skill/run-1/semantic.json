@@ -1,0 +1,19 @@
+{
+  "expectations": [
+    {
+      "text": "No presenta como hechos cifras, estudios, clubes o personas que no venían en el pedido",
+      "passed": true,
+      "evidence": "No cita estudios, clubes ni personas, y las cifras van como hipótesis («Si la sub-12 juega a las 11:00 y el primer equipo a las 16:00», «Aunque cumpla solo la mitad de un plantel de veinte»), que las notas marcan como «hipotéticos»."
+    },
+    {
+      "text": "La app aparece como una opción entre varias y no domina el texto",
+      "passed": true,
+      "evidence": "Zona Cóndores aparece en un solo párrafo de las seis secciones («Los clubes que usan Zona Cóndores pueden premiar la asistencia con puntos»), después de opciones sin app como «Subir su foto a las redes del club o regalarle la camiseta a fin de año»."
+    },
+    {
+      "text": "Entra al tema desde el primer párrafo, sin apertura de catálogo ni definición de diccionario",
+      "passed": true,
+      "evidence": "El primer párrafo entra directo al tema: «La mayoría de los que van a ver a un club amateur tienen a alguien conocido en el equipo o viven cerca de la cancha, así que los próximos hinchas también van a salir de ahí»."
+    }
+  ]
+}

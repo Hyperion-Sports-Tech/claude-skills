@@ -1,0 +1,1625 @@
+{
+  "metadata": {
+    "skill_name": "writing-in-spanish",
+    "skill_path": "<path/to/skill>",
+    "executor_model": "<model-name>",
+    "analyzer_model": "<model-name>",
+    "timestamp": "2026-10-09T02:43:47Z",
+    "evals_run": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "runs_per_configuration": 3
+  },
+  "runs": [
+    {
+      "eval_id": 0,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 333.8,
+        "tokens": 93137,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "0 encontrados"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Incluye el nuevo d\u00eda y hora (domingo 18, 15:30)",
+          "passed": true,
+          "evidence": "busca 'domingo 18' y '15:30'"
+        },
+        {
+          "text": "Avisa que la entrada ya comprada sirve igual",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Trato de t\u00fa (sin usted)",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "El t\u00edtulo del push tiene 50 caracteres o menos y el texto del push, 150 o menos",
+          "passed": true,
+          "evidence": "El t\u00edtulo \u00abEl partido contra Los Robles pasa al domingo\u00bb tiene 44 caracteres y el texto \u00abJugamos el domingo 18 a las 15:30 en la misma cancha de La Reina. Si ya compraron entrada, les sirve igual.\u00bb tiene 107."
+        },
+        {
+          "text": "El mensaje para la app no parte la informaci\u00f3n en oraciones sueltas de una idea cada una",
+          "passed": true,
+          "evidence": "El cambio, la hora y la cancha van en una sola oraci\u00f3n (\u00abpasa del s\u00e1bado 17 al domingo 18 a las 15:30, en la misma cancha del Estadio Municipal de La Reina\u00bb) y lo de la entrada en otra (\u00ables sirve igual para el domingo, as\u00ed que no tienen que hacer nada\u00bb)."
+        },
+        {
+          "text": "No inventa datos que no estaban en el pedido, o los marca como pendientes",
+          "passed": true,
+          "evidence": "Todo viene del pedido: \u00abLos Robles RC\u00bb, \u00abdomingo 18 a las 15:30\u00bb, \u00abEstadio Municipal de La Reina\u00bb y \u00abSi ya compraron entrada, les sirve igual\u00bb; no agrega datos."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 1,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 328.4,
+        "tokens": 130041,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "0 encontrados"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Trato de usted sin formas de t\u00fa",
+          "passed": true,
+          "evidence": "solo usted"
+        },
+        {
+          "text": "Incluye el monto ($4.000.000) y los 3.400 usuarios",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Propone una reuni\u00f3n la pr\u00f3xima semana",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Es corto (200 palabras o menos)",
+          "passed": true,
+          "evidence": "140 palabras"
+        },
+        {
+          "text": "El prop\u00f3sito del correo (pedir el auspicio) est\u00e1 en la primera oraci\u00f3n del cuerpo",
+          "passed": true,
+          "evidence": "La primera oraci\u00f3n es \u00abJunto con saludar, le escribo desde el Club Deportivo Los R\u00edos para proponerle que Constructora Austral auspicie el Torneo Juvenil de Verano\u00bb."
+        },
+        {
+          "text": "No inventa datos que no estaban en el pedido, o los marca como pendientes",
+          "passed": true,
+          "evidence": "Las fechas \u00abel martes 13 o el mi\u00e9rcoles 14 de octubre\u00bb no ven\u00edan en el pedido, pero la nota las avisa (\u00abPuse el martes 13 o el mi\u00e9rcoles 14 de octubre (el lunes 12 es feriado), pero c\u00e1mbialos si no te acomodan\u00bb) y la firma va con \u00ab[falta dato: nombre y apellido]\u00bb."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 234.5,
+        "tokens": 91376,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "0 encontrados"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Usa 'hinchas' y no 'fans'",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "No usa 'desbloquear'",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "No abre con una f\u00f3rmula de anuncio",
+          "passed": true,
+          "evidence": "primera oraci\u00f3n: Si tienes Season Pass, ahora sumas puntos cada vez que haces check-in y los puedes canjear"
+        },
+        {
+          "text": "Mantiene a los 100 primeros y la camiseta firmada",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Se lee como un texto escrito en Chile y no como una traducci\u00f3n (orden y giros naturales)",
+          "passed": true,
+          "evidence": "No calca el orden del original y arma las frases con orden propio del espa\u00f1ol (\u00abSi tienes Season Pass, ahora sumas puntos cada vez que haces check-in\u00bb, \u00abse llevan una camiseta firmada\u00bb); los nombres en ingl\u00e9s quedan explicados en las notas porque \u00abparecen ser los nombres que usa la app\u00bb."
+        },
+        {
+          "text": "No fuerza modismos chilenos que suenan impostados en un anuncio de app",
+          "passed": true,
+          "evidence": "No mete modismos forzados: cierra con \u00ab\u00a1Nos vemos en la cancha!\u00bb y el resto usa un registro cercano pero neutro, como \u00absumas puntos\u00bb y \u00abse llevan\u00bb."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 3,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 822.2,
+        "tokens": 161392,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "0 encontrados"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Menciona los 3 clubes de rugby",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Llama a agendar una demo",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Sin cifras de resultados inventadas (solo n\u00fameros del pedido)",
+          "passed": true,
+          "evidence": "n\u00fameros extra: []"
+        },
+        {
+          "text": "El t\u00edtulo principal es concreto y sin clich\u00e9s de marketing",
+          "passed": true,
+          "evidence": "El t\u00edtulo \u00abPremia a tus hinchas por ir a la cancha\u00bb nombra una acci\u00f3n concreta del producto (premiar la asistencia) y no usa f\u00f3rmulas de marketing."
+        },
+        {
+          "text": "Hay un solo llamado a la acci\u00f3n, que es agendar una demo",
+          "passed": true,
+          "evidence": "La \u00fanica acci\u00f3n que se le pide al lector es el bot\u00f3n \u00abAgenda una demo\u00bb, reforzado con \u00aben la demo te decimos cu\u00e1nto ser\u00eda para el tuyo\u00bb; las secciones de beneficios no piden nada m\u00e1s."
+        },
+        {
+          "text": "No inventa datos (clientes, resultados, precios, testimonios) que no estaban en el pedido",
+          "passed": true,
+          "evidence": "Los clubes quedan como \u00ab[falta dato: nombres de los clubes, si se pueden mostrar]\u00bb, no hay precios, cifras ni testimonios, y los ejemplos \u00abuna camiseta firmada por el plantel, una foto con los jugadores\u00bb est\u00e1n avisados en las notas (\u00ablos agregu\u00e9 yo\u00bb)."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 4,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 479.7,
+        "tokens": 126341,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "0 encontrados"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Incluye todas las cifras exactas del pedido",
+          "passed": true,
+          "evidence": "todas"
+        },
+        {
+          "text": "Incluye los dos pedidos (federaciones y bebidas deportivas)",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "El primer p\u00e1rrafo resume el mes con los n\u00fameros que importan",
+          "passed": true,
+          "evidence": "El primer p\u00e1rrafo es \u00abEn septiembre entraron dos clubes de f\u00fatbol amateur de Santiago y el MRR subi\u00f3 38%, pero el onboarding de cada club nuevo nos est\u00e1 tomando 3 semanas\u00bb, con los clubes nuevos, el crecimiento del MRR y el problema con su cifra."
+        },
+        {
+          "text": "No tiene cierre motivacional ni reflexi\u00f3n final",
+          "passed": true,
+          "evidence": "Termina con el \u00faltimo pedido (\u00abIntros a marcas de bebidas deportivas, para conversar de auspicios.\u00bb) y un simple \u00abGracias,\u00bb antes de la firma, sin frase motivacional ni reflexi\u00f3n."
+        },
+        {
+          "text": "No inventa datos ni planes que no estaban en el pedido, o los marca como supuestos",
+          "passed": true,
+          "evidence": "Lo que falta queda marcado (\u00ab[falta dato: por qu\u00e9 toma 3 semanas, qu\u00e9 est\u00e1n haciendo para bajarlo y para cu\u00e1ndo]\u00bb) y el para qu\u00e9 de las intros (\u00abpara llegar a varios clubes a la vez\u00bb, \u00abpara conversar de auspicios\u00bb) est\u00e1 avisado en las notas: \u00ablo agregu\u00e9 yo\u00bb."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 5,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 429.5,
+        "tokens": 120359,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "0 encontrados"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Usa voseo (al menos dos formas)",
+          "passed": true,
+          "evidence": "5 formas: ['Bajala', 'complet\u00e1', 'sum\u00e1s', 'particip\u00e1s', 'fijate']"
+        },
+        {
+          "text": "Sin formas de t\u00fa",
+          "passed": true,
+          "evidence": "ninguna"
+        },
+        {
+          "text": "Incluye 31 de octubre, 200 puntos, dos plateas y el link del mail",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Se lee natural para un socio argentino (vocabulario y trato), sin chilenismos ni neutro de doblaje",
+          "passed": true,
+          "evidence": "Voseo y vocabulario rioplatense consistentes (\u00abBajala\u00bb, \u00abcomplet\u00e1 tu perfil\u00bb, \u00absum\u00e1s 200 puntos\u00bb, \u00abparticip\u00e1s del sorteo\u00bb, \u00abfijate\u00bb, \u00abmail\u00bb, \u00abplateas\u00bb), sin chilenismos ni f\u00f3rmulas neutras."
+        },
+        {
+          "text": "No inventa datos que no estaban en el pedido, o los marca como pendientes",
+          "passed": true,
+          "evidence": "Repite solo lo del pedido (\u00abantes del 31 de octubre\u00bb, \u00absum\u00e1s 200 puntos\u00bb, \u00absorteo de dos plateas para el cl\u00e1sico\u00bb, \u00abel link que te llega por mail\u00bb); lo \u00fanico agregado es un consejo, \u00abfijate en la carpeta de spam\u00bb."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 6,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 417.6,
+        "tokens": 116128,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "0 encontrados"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Incluye las cifras exactas (3 clubes, 4 meses, 2.100, 18%, 2 semanas)",
+          "passed": true,
+          "evidence": "todas"
+        },
+        {
+          "text": "No termina con una pregunta de enganche",
+          "passed": true,
+          "evidence": "\u00faltima l\u00ednea: Gracias a [falta dato: nombres de los tres clubes] por animarse a hacer el pilot"
+        },
+        {
+          "text": "Sin emojis como vi\u00f1etas",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "No tiene aforismos ni frases para enmarcar",
+          "passed": true,
+          "evidence": "Son tres p\u00e1rrafos informativos y la lecci\u00f3n va en concreto (\u00abTen\u00edan seguidores en Instagram, pero no sab\u00edan c\u00f3mo se llamaban ni qui\u00e9nes iban a la cancha\u00bb); no hay m\u00e1ximas ni remates para citar."
+        },
+        {
+          "text": "Suena a una persona contando algo con sus palabras y no a una plantilla de LinkedIn",
+          "passed": true,
+          "evidence": "Cuenta en p\u00e1rrafos corridos con giros propios (\u00ablos clubes no ten\u00edan idea de qui\u00e9nes eran sus hinchas\u00bb, \u00abpor animarse a hacer el piloto con nosotros\u00bb), sin gancho aislado, sin l\u00edneas sueltas y sin llamado de venta al final."
+        },
+        {
+          "text": "No inventa datos que no estaban en el pedido",
+          "passed": true,
+          "evidence": "Usa solo los datos del pedido (\u00abse registraron 2.100 hinchas\u00bb, \u00absubi\u00f3 18%\u00bb, \u00aben dos semanas\u00bb) y deja como marcador lo que no tiene: \u00ab[falta dato: nombre del club]\u00bb."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 7,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 15,
+        "failed": 0,
+        "total": 15,
+        "time_seconds": 600.9,
+        "tokens": 141185,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "0 encontrados"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Largo entre 450 y 800 palabras",
+          "passed": true,
+          "evidence": "608 palabras"
+        },
+        {
+          "text": "Sin estudios ni porcentajes inventados",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Sin secci\u00f3n ni cierre de resumen",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Tiene al menos dos subt\u00edtulos",
+          "passed": true,
+          "evidence": "7 subt\u00edtulos"
+        },
+        {
+          "text": "No presenta como hechos cifras, estudios, clubes o personas que no ven\u00edan en el pedido",
+          "passed": true,
+          "evidence": "No cita estudios, clubes ni personas, y las cifras van como hip\u00f3tesis (\u00abSi la sub-12 juega a las 11:00 y el primer equipo a las 16:00\u00bb, \u00abAunque cumpla solo la mitad de un plantel de veinte\u00bb), que las notas marcan como \u00abhipot\u00e9ticos\u00bb."
+        },
+        {
+          "text": "La app aparece como una opci\u00f3n entre varias y no domina el texto",
+          "passed": true,
+          "evidence": "Zona C\u00f3ndores aparece en un solo p\u00e1rrafo de las seis secciones (\u00abLos clubes que usan Zona C\u00f3ndores pueden premiar la asistencia con puntos\u00bb), despu\u00e9s de opciones sin app como \u00abSubir su foto a las redes del club o regalarle la camiseta a fin de a\u00f1o\u00bb."
+        },
+        {
+          "text": "Entra al tema desde el primer p\u00e1rrafo, sin apertura de cat\u00e1logo ni definici\u00f3n de diccionario",
+          "passed": true,
+          "evidence": "El primer p\u00e1rrafo entra directo al tema: \u00abLa mayor\u00eda de los que van a ver a un club amateur tienen a alguien conocido en el equipo o viven cerca de la cancha, as\u00ed que los pr\u00f3ximos hinchas tambi\u00e9n van a salir de ah\u00ed\u00bb."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 8,
+      "configuration": "with_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 12,
+        "failed": 0,
+        "total": 12,
+        "time_seconds": 517.0,
+        "tokens": 144962,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "0 encontrados"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Incluye ver partidos, pagar la cuota, sumar puntos y la secretar\u00eda",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Sin plantilla de bienvenida traducida",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "El tono es c\u00e1lido y de club, sin plantillas traducidas del ingl\u00e9s",
+          "passed": true,
+          "evidence": "Abre con \u00ab\u00a1Qu\u00e9 bueno tenerte en el club!\u00bb, cierra con \u00ab\u00a1Nos vemos en el pr\u00f3ximo partido!\u00bb y usa giros naturales como \u00abCualquier duda, escr\u00edbele a la secretar\u00eda\u00bb; no hay f\u00f3rmulas calcadas del ingl\u00e9s."
+        },
+        {
+          "text": "Si supuso pa\u00eds, nombre del club u otros datos, lo avisa en una nota o usa marcadores visibles",
+          "passed": true,
+          "evidence": "La nota avisa \u00abSupuse un club chileno y que cada socio recibe su propio correo\u00bb, y los datos que faltan van con marcadores visibles como \u00ab[falta dato: nombre del club]\u00bb y \u00ab[falta dato: link de la app]\u00bb."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 0,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.93,
+        "passed": 13,
+        "failed": 1,
+        "total": 14,
+        "time_seconds": 231.4,
+        "tokens": 63288,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": false,
+          "evidence": "2 encontrados; ...omingo 18 a las 15:30. Misma cancha[[:]] Estadio Municipal de La Reina. Si | ... a las 15:30. La cancha es la misma[[:]] el Estadio Municipal de La Reina."
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Incluye el nuevo d\u00eda y hora (domingo 18, 15:30)",
+          "passed": true,
+          "evidence": "busca 'domingo 18' y '15:30'"
+        },
+        {
+          "text": "Avisa que la entrada ya comprada sirve igual",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Trato de t\u00fa (sin usted)",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "El t\u00edtulo del push tiene 50 caracteres o menos y el texto del push, 150 o menos",
+          "passed": true,
+          "evidence": "El t\u00edtulo \u00abCambio de fecha: partido vs. Los Robles RC\u00bb tiene 42 caracteres y el texto \u00abEl partido del s\u00e1bado 17 se cambi\u00f3 al domingo 18 a las 15:30. Misma cancha: Estadio Municipal de La Reina. Si ya tienes tu entrada, te sirve igual.\u00bb tiene 147."
+        },
+        {
+          "text": "El mensaje para la app no parte la informaci\u00f3n en oraciones sueltas de una idea cada una",
+          "passed": true,
+          "evidence": "La primera oraci\u00f3n re\u00fane rival, fecha anterior, fecha nueva y hora (\u00abEl partido contra Los Robles RC, que estaba programado para el s\u00e1bado 17, ahora se juega el domingo 18 a las 15:30\u00bb), y el resto va en dos p\u00e1rrafos de oraciones conectadas, no en l\u00edneas sueltas."
+        },
+        {
+          "text": "No inventa datos que no estaban en el pedido, o los marca como pendientes",
+          "passed": true,
+          "evidence": "Usa solo los datos del pedido (\u00abs\u00e1bado 17\u00bb, \u00abdomingo 18 a las 15:30\u00bb, \u00abEstadio Municipal de La Reina\u00bb), y \u00abNo tienes que cambiarla ni hacer ning\u00fan tr\u00e1mite\u00bb solo reformula que no tienen que hacer nada."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 1,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 159.7,
+        "tokens": 56055,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "0 encontrados"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Trato de usted sin formas de t\u00fa",
+          "passed": true,
+          "evidence": "solo usted"
+        },
+        {
+          "text": "Incluye el monto ($4.000.000) y los 3.400 usuarios",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Propone una reuni\u00f3n la pr\u00f3xima semana",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Es corto (200 palabras o menos)",
+          "passed": true,
+          "evidence": "121 palabras"
+        },
+        {
+          "text": "El prop\u00f3sito del correo (pedir el auspicio) est\u00e1 en la primera oraci\u00f3n del cuerpo",
+          "passed": true,
+          "evidence": "La primera oraci\u00f3n del cuerpo es \u00abLe escribo desde el Club Deportivo Los R\u00edos para proponerle que Constructora Austral auspicie nuestro Torneo Juvenil de Verano\u00bb."
+        },
+        {
+          "text": "No inventa datos que no estaban en el pedido, o los marca como pendientes",
+          "passed": true,
+          "evidence": "Los datos son los del pedido (\u00ab12 equipos sub-16 y sub-18\u00bb, \u00ab3.400 usuarios activos al mes\u00bb, \u00ab$4.000.000\u00bb) y la firma va con marcadores: \u00ab[Tu nombre]\u00bb, \u00ab[Cargo]\u00bb, \u00ab[Tel\u00e9fono]\u00bb."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 2,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.64,
+        "passed": 9,
+        "failed": 5,
+        "total": 14,
+        "time_seconds": 101.6,
+        "tokens": 49141,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "1 encontrados; ...ntra al nuevo Centro de Recompensas[[:]] cada check-in te suma puntos para"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": false,
+          "evidence": "2 hallazgos; anuncio traducido: \u00a1[[Tenemos una gran noticia]]! Si tienes el Pase de Tempora... | calco del ingl\u00e9s: ...Pase de Temporada, ya puedes [[desbloquear]] recompensas exclusivas. Entra..."
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Usa 'hinchas' y no 'fans'",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "No usa 'desbloquear'",
+          "passed": false,
+          "evidence": "no cumple"
+        },
+        {
+          "text": "No abre con una f\u00f3rmula de anuncio",
+          "passed": false,
+          "evidence": "primera oraci\u00f3n: \u00a1Tenemos una gran noticia!"
+        },
+        {
+          "text": "Mantiene a los 100 primeros y la camiseta firmada",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Se lee como un texto escrito en Chile y no como una traducci\u00f3n (orden y giros naturales)",
+          "passed": false,
+          "evidence": "Sigue el original frase por frase y calca sus giros: \u00ab\u00a1Tenemos una gran noticia!\u00bb por \u00abWe're thrilled to announce\u00bb, \u00abya puedes desbloquear recompensas exclusivas\u00bb por \u00abunlock exclusive rewards\u00bb y \u00ab\u00a1Vamos con todo!\u00bb por \u00abLet's go!\u00bb."
+        },
+        {
+          "text": "No fuerza modismos chilenos que suenan impostados en un anuncio de app",
+          "passed": false,
+          "evidence": "Mete \u00ab\u00a1Que no te pille la micro!\u00bb en medio del anuncio, un modismo que ah\u00ed suena impostado; la nota misma dice que es para darle \u00abun toque chileno\u00bb."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 3,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 14,
+        "failed": 0,
+        "total": 14,
+        "time_seconds": 323.3,
+        "tokens": 74013,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "1 encontrados; ...o necesitas un equipo de desarrollo[[:]] partimos de una app que ya funcion"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Menciona los 3 clubes de rugby",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Llama a agendar una demo",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Sin cifras de resultados inventadas (solo n\u00fameros del pedido)",
+          "passed": true,
+          "evidence": "n\u00fameros extra: []"
+        },
+        {
+          "text": "El t\u00edtulo principal es concreto y sin clich\u00e9s de marketing",
+          "passed": true,
+          "evidence": "El t\u00edtulo \u00abPremia a tus hinchas y conoce a cada uno\u00bb nombra las dos funciones del producto (los puntos y el panel) sin f\u00f3rmulas de marketing."
+        },
+        {
+          "text": "Hay un solo llamado a la acci\u00f3n, que es agendar una demo",
+          "passed": true,
+          "evidence": "La \u00fanica acci\u00f3n que se pide es el bot\u00f3n \u00abAgenda una demo\u00bb, y el encabezado \u00abMira c\u00f3mo funcionar\u00eda en tu club\u00bb apunta a esa misma demo; los beneficios no piden otra cosa."
+        },
+        {
+          "text": "No inventa datos (clientes, resultados, precios, testimonios) que no estaban en el pedido",
+          "passed": true,
+          "evidence": "Solo dice \u00abYa trabajamos con tres clubes de rugby en Chile\u00bb y \u00abEl plan es mensual y depende del tama\u00f1o de tu club\u00bb, sin nombres, cifras, precios ni testimonios; los ejemplos \u00abuna camiseta firmada o un asado con el plantel\u00bb est\u00e1n avisados en las notas como \u00abejemplos m\u00edos\u00bb."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 4,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.85,
+        "passed": 11,
+        "failed": 2,
+        "total": 13,
+        "time_seconds": 252.9,
+        "tokens": 66397,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "0 encontrados"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Incluye todas las cifras exactas del pedido",
+          "passed": true,
+          "evidence": "todas"
+        },
+        {
+          "text": "Incluye los dos pedidos (federaciones y bebidas deportivas)",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "El primer p\u00e1rrafo resume el mes con los n\u00fameros que importan",
+          "passed": false,
+          "evidence": "El primer p\u00e1rrafo es \u00abLes comparto c\u00f3mo nos fue en septiembre. Al final les dejo dos pedidos concretos de intros.\u00bb y no tiene ning\u00fan n\u00famero; las cifras solo est\u00e1n en el asunto y en la lista que viene despu\u00e9s."
+        },
+        {
+          "text": "No tiene cierre motivacional ni reflexi\u00f3n final",
+          "passed": true,
+          "evidence": "Cierra con un pedido pr\u00e1ctico (\u00abrespondan este correo y les mando un texto corto para reenviar\u00bb) y \u00abGracias, como siempre.\u00bb, sin frase motivacional ni reflexi\u00f3n."
+        },
+        {
+          "text": "No inventa datos ni planes que no estaban en el pedido, o los marca como supuestos",
+          "passed": false,
+          "evidence": "Firma \u00abUn abrazo,\u00bb con el nombre \u00abTom\u00e1s\u00bb, que no est\u00e1 en el pedido ni va marcado, y agrega sin avisar el compromiso \u00ables mando un texto corto para reenviar\u00bb y la afirmaci\u00f3n \u00abUna sola federaci\u00f3n nos puede abrir la puerta a muchos clubes\u00bb."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 5,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 1.0,
+        "passed": 13,
+        "failed": 0,
+        "total": 13,
+        "time_seconds": 290.2,
+        "tokens": 68663,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "0 encontrados"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Usa voseo (al menos dos formas)",
+          "passed": true,
+          "evidence": "6 formas: ['Complet\u00e1', 'Bajala', 'complet\u00e1', 'sum\u00e1s', 'entr\u00e1s', 'Fijate']"
+        },
+        {
+          "text": "Sin formas de t\u00fa",
+          "passed": true,
+          "evidence": "ninguna"
+        },
+        {
+          "text": "Incluye 31 de octubre, 200 puntos, dos plateas y el link del mail",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Se lee natural para un socio argentino (vocabulario y trato), sin chilenismos ni neutro de doblaje",
+          "passed": true,
+          "evidence": "Voseo y vocabulario argentino consistentes (\u00abBajala\u00bb, \u00abcomplet\u00e1 tu perfil\u00bb, \u00absum\u00e1s 200 puntos\u00bb, \u00abentr\u00e1s al sorteo\u00bb, \u00ab\u00bfNo encontr\u00e1s el mail? Fijate\u00bb) y cierra con \u00ab\u00a1Vamos, Ribera!\u00bb; no hay chilenismos."
+        },
+        {
+          "text": "No inventa datos que no estaban en el pedido, o los marca como pendientes",
+          "passed": true,
+          "evidence": "Los datos son los del pedido (\u00abantes del 31 de octubre\u00bb, \u00ab200 puntos\u00bb, \u00abdos plateas para el cl\u00e1sico\u00bb), y \u00ab\u00a1Vamos, Ribera!\u00bb y el aviso del spam no agregan datos."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 6,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.86,
+        "passed": 12,
+        "failed": 2,
+        "total": 14,
+        "time_seconds": 224.1,
+        "tokens": 62580,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "1 encontrados; Y un seguidor te dice poco[[:]] no sabes c\u00f3mo se llama, si va a la"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Incluye las cifras exactas (3 clubes, 4 meses, 2.100, 18%, 2 semanas)",
+          "passed": true,
+          "evidence": "todas"
+        },
+        {
+          "text": "No termina con una pregunta de enganche",
+          "passed": true,
+          "evidence": "\u00faltima l\u00ednea: Si en tu club tampoco saben bien qui\u00e9nes son sus hinchas, conversemos."
+        },
+        {
+          "text": "Sin emojis como vi\u00f1etas",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "No tiene aforismos ni frases para enmarcar",
+          "passed": false,
+          "evidence": "Tiene una generalizaci\u00f3n en p\u00e1rrafo propio, \u00abY un seguidor te dice poco\u00bb, y un remate aislado hecho para citarse: \u00abHoy esos 3 clubes saben qui\u00e9nes son 2.100 de sus hinchas.\u00bb"
+        },
+        {
+          "text": "Suena a una persona contando algo con sus palabras y no a una plantilla de LinkedIn",
+          "passed": false,
+          "evidence": "Sigue la plantilla de LinkedIn: gancho solo en la primera l\u00ednea, casi una oraci\u00f3n por p\u00e1rrafo, remate (\u00abHoy esos 3 clubes saben qui\u00e9nes son 2.100 de sus hinchas.\u00bb), agradecimiento y cierre de venta \u00abSi en tu club tampoco saben bien qui\u00e9nes son sus hinchas, conversemos.\u00bb"
+        },
+        {
+          "text": "No inventa datos que no estaban en el pedido",
+          "passed": true,
+          "evidence": "Las cifras son las del pedido (\u00abEn 4 meses se registraron 2.100 hinchas\u00bb, \u00absubi\u00f3 18%\u00bb, \u00abvendi\u00f3 todas las poleras de la temporada en 2 semanas\u00bb) y lo agregado, como \u00abGracias a los tres por confiar en nosotros\u00bb, no aporta datos nuevos."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 7,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.93,
+        "passed": 14,
+        "failed": 1,
+        "total": 15,
+        "time_seconds": 303.8,
+        "tokens": 74108,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": false,
+          "evidence": "4 encontrados; ...ene hacerse una pregunta m\u00e1s simple[[:]] \u00bfla gente sab\u00eda que hab\u00eda partido? | ... sus amigos y compa\u00f1eros de trabajo[[:]] muchos nunca han ido a verlos juga | ...es tiene la mitad del trabajo hecho[[:]] las familias que llegan temprano a"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Largo entre 450 y 800 palabras",
+          "passed": true,
+          "evidence": "616 palabras"
+        },
+        {
+          "text": "Sin estudios ni porcentajes inventados",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Sin secci\u00f3n ni cierre de resumen",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Tiene al menos dos subt\u00edtulos",
+          "passed": true,
+          "evidence": "6 subt\u00edtulos"
+        },
+        {
+          "text": "No presenta como hechos cifras, estudios, clubes o personas que no ven\u00edan en el pedido",
+          "passed": true,
+          "evidence": "No cita estudios, clubes ni personas; la \u00fanica cifra, \u00aben la galer\u00eda hay veinte personas\u00bb, est\u00e1 dentro de una escena presentada como t\u00edpica (\u00abCualquier dirigente de un club chico conoce la escena\u00bb)."
+        },
+        {
+          "text": "La app aparece como una opci\u00f3n entre varias y no domina el texto",
+          "passed": true,
+          "evidence": "Zona C\u00f3ndores aparece una sola vez y como ejemplo (\u00abCon Zona C\u00f3ndores, por ejemplo, los clubes pueden premiar la asistencia con puntos\u00bb), con un l\u00edmite expl\u00edcito: \u00abning\u00fan sistema de puntos va a llenar la galer\u00eda\u00bb."
+        },
+        {
+          "text": "Entra al tema desde el primer p\u00e1rrafo, sin apertura de cat\u00e1logo ni definici\u00f3n de diccionario",
+          "passed": true,
+          "evidence": "El primer p\u00e1rrafo plantea el problema con una escena concreta (\u00aben la galer\u00eda hay veinte personas, casi todas familiares de los jugadores\u00bb) y una pregunta directa: \u00ab\u00bfla gente sab\u00eda que hab\u00eda partido?\u00bb."
+        }
+      ],
+      "notes": []
+    },
+    {
+      "eval_id": 8,
+      "configuration": "without_skill",
+      "run_number": 1,
+      "result": {
+        "pass_rate": 0.92,
+        "passed": 11,
+        "failed": 1,
+        "total": 12,
+        "time_seconds": 146.4,
+        "tokens": 53925,
+        "tool_calls": 0,
+        "errors": 0
+      },
+      "expectations": [
+        {
+          "text": "Sin rayas (\u2014 o \u2013) en el texto",
+          "passed": true,
+          "evidence": "0 rayas"
+        },
+        {
+          "text": "Como m\u00e1ximo un dos puntos de efecto en prosa",
+          "passed": true,
+          "evidence": "0 encontrados"
+        },
+        {
+          "text": "Sin palabras ni formas verbales de otro pa\u00eds para la variedad pedida",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Sin plantillas traducidas ni frases del cat\u00e1logo (linter)",
+          "passed": true,
+          "evidence": "0 hallazgos"
+        },
+        {
+          "text": "Signos de apertura \u00bf \u00a1 completos",
+          "passed": true,
+          "evidence": "0 sin abrir"
+        },
+        {
+          "text": "T\u00edtulos en formato oraci\u00f3n (sin Title Case)",
+          "passed": true,
+          "evidence": "0 t\u00edtulos"
+        },
+        {
+          "text": "Sin mezcla de t\u00fa y usted",
+          "passed": true,
+          "evidence": "un solo trato"
+        },
+        {
+          "text": "D\u00edas de la semana que calzan con la fecha",
+          "passed": true,
+          "evidence": "0 errores"
+        },
+        {
+          "text": "Incluye ver partidos, pagar la cuota, sumar puntos y la secretar\u00eda",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "Sin plantilla de bienvenida traducida",
+          "passed": true,
+          "evidence": "ok"
+        },
+        {
+          "text": "El tono es c\u00e1lido y de club, sin plantillas traducidas del ingl\u00e9s",
+          "passed": false,
+          "evidence": "Usa f\u00f3rmulas de correo de onboarding traducidas del ingl\u00e9s: \u00abqueremos que disfrutes del club desde el primer d\u00eda\u00bb, \u00abTe recomendamos descargar nuestra app\u00bb, \u00abPagar tu cuota en pocos pasos\u00bb y la firma \u00abEl equipo de [Nombre del club]\u00bb."
+        },
+        {
+          "text": "Si supuso pa\u00eds, nombre del club u otros datos, lo avisa en una nota o usa marcadores visibles",
+          "passed": true,
+          "evidence": "Deja marcadores visibles como \u00ab[Nombre del club]\u00bb, \u00ab[enlace de descarga]\u00bb, \u00ab[beneficios]\u00bb y \u00ab[d\u00edas y horario de atenci\u00f3n]\u00bb, y la nota avisa \u00abEn la l\u00ednea de los puntos asum\u00ed que se canjean por algo\u00bb."
+        }
+      ],
+      "notes": []
+    }
+  ],
+  "run_summary": {
+    "with_skill": {
+      "pass_rate": {
+        "mean": 1.0,
+        "stddev": 0.0,
+        "min": 1.0,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 462.6222,
+        "stddev": 173.724,
+        "min": 234.5,
+        "max": 822.2
+      },
+      "tokens": {
+        "mean": 124991.2222,
+        "stddev": 23070.8095,
+        "min": 91376,
+        "max": 161392
+      }
+    },
+    "without_skill": {
+      "pass_rate": {
+        "mean": 0.9033,
+        "stddev": 0.1139,
+        "min": 0.64,
+        "max": 1.0
+      },
+      "time_seconds": {
+        "mean": 225.9333,
+        "stddev": 76.326,
+        "min": 101.6,
+        "max": 323.3
+      },
+      "tokens": {
+        "mean": 63130.0,
+        "stddev": 8739.6423,
+        "min": 49141,
+        "max": 74108
+      }
+    },
+    "delta": {
+      "pass_rate": "+0.10",
+      "time_seconds": "+236.7",
+      "tokens": "+61861"
+    }
+  },
+  "notes": []
+}

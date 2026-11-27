@@ -1,15 +1,15 @@
 ---
 name: humanizer
 description: >
-  Use when existing prose sounds like a machine wrote it and has to read like a
-  person did: marketing and product copy, landing pages, in-app text, investor
-  updates, sponsor and partner proposals, one-pagers, decks, LinkedIn posts.
-  Works in Spanish and English. Trigger on "esto suena a IA", "suena a ChatGPT",
-  "humaniza esto", "hazlo más corto", "make this sound human", "tighten this
-  up", "this reads like marketing fluff", or any request to edit, shorten,
-  sharpen or de-fluff text that already exists. Use it even when the user only
-  says the text feels long, generic, or off. Do NOT use for writing from
-  scratch, for translation, or for code and code comments.
+  Use when existing English prose sounds like a machine wrote it and has to read
+  like a person did: marketing and product copy, landing pages, in-app text,
+  investor updates, sponsor and partner proposals, one-pagers, decks, LinkedIn
+  posts. Trigger on "make this sound human", "tighten this up", "this reads like
+  marketing fluff", "de-slop this", or any request to edit, shorten, sharpen or
+  de-fluff English text that already exists. Use it even when the user only says
+  the text feels long, generic, or off. Do NOT use for Spanish text, new or
+  existing (use writing-in-spanish), for writing from scratch, or for code and
+  code comments.
 ---
 
 # Humanizer
@@ -23,11 +23,12 @@ The value function comes from the Minimalist role in `multi-agent-council`: **th
 ## When to use
 
 - The text exists already and reads like an LLM produced it
-- Spanish copy that sounds translated from English marketing
 - An investor or sponsor document where the ask is buried in paragraph four
 - Anything the user calls long, generic, inflated, or "off"
 
 Do not use it to write a first draft, to translate, or on code. If the user wants new content, write the content; this skill only edits.
+
+Spanish text, new or existing, belongs to the `writing-in-spanish` skill, which uses the same Spanish catalog plus Chilean grammar, vocabulary and channel guidance. If you were invoked on Spanish text anyway, the Spanish sections below still apply.
 
 ## Before the first pass
 
@@ -141,7 +142,7 @@ The ten that show up in almost every Spanish draft, so you can start before open
 
 Write for a Chilean reader unless the user says otherwise. Models default to Peninsular Spanish, and it reads foreign here.
 
-- "tú", never "vosotros". "usted" only for institutional and sponsor documents, and then hold it for the whole text
+- "tú", never "vosotros". For usted, follow section 6 of `references/variedades.md`: decide from context, and when there is no signal, pick the likelier option and say so. One form of address for the whole text
 - "celular" not "móvil", "computador" not "ordenador", "arriendo" not "alquiler"
 - Avoid "coger" entirely
 - Opening marks are required: "¿Cómo funciona?" and "¡Vamos!", not "Como funciona?"
@@ -167,7 +168,9 @@ Do not hand-scan for dashes and curly quotes. Run:
 python skills/humanizer/scripts/check_tells.py OUTPUT.md --original SOURCE.md
 ```
 
-It reports em and en dashes, curly quotes, emoji, Title Case headings, bold-label list items, Peninsular Spanish, gerund tack-ons, missing opening marks, banned phrases with line numbers, the word count delta, and sentence length variance. Code blocks, inline code, YAML frontmatter and link URLs are excluded from every check, so it will not flag your snippets.
+It reports em and en dashes, curly quotes, emoji, Title Case headings, bold-label list items, Peninsular Spanish, gerund tack-ons, missing opening marks, banned phrases with line numbers, the word count delta, and sentence length variance. For Spanish it also flags colons used as a dramatic pause, runs of short sentences, words and verb forms from another country, local profanity, tú mixed with usted, and weekdays that do not match their date. Code blocks, inline code, YAML frontmatter and link URLs are excluded from every check, so it will not flag your snippets.
+
+The Spanish checks assume a Chilean reader. For another country add `--variety ar` (or `uy`, `mx`, `co`, `pe`, or `latam` for several countries at once).
 
 It is a lint, not a gate. Read what it flags and decide. A flagged phrase inside a quotation stays.
 
@@ -214,4 +217,7 @@ When unsure, look for several tells together in the same paragraph.
 - `references/ai-tells-es.md`, the Spanish catalog. Read it for any Spanish text
 - `references/ai-tells-en.md`, the English catalog, condensed from Wikipedia's "Signs of AI writing"
 - `references/glossary-keep-in-english.md`, which terms stay in English and how to decide for a term that is not listed
+- `references/variedades.md`, address, vocabulary, formats and local profanity for Chile, Argentina, Uruguay, Mexico, Colombia, Peru and neutral Latin American Spanish. Read it when the reader is not Chilean
 - `scripts/check_tells.py`, the mechanical linter
+
+`ai-tells-es.md`, `variedades.md`, `glossary-keep-in-english.md` and `check_tells.py` are shared with the `writing-in-spanish` skill, which keeps identical copies. Change one, copy it to the other.

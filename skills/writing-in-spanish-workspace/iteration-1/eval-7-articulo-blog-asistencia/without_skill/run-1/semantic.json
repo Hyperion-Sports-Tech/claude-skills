@@ -1,0 +1,19 @@
+{
+  "expectations": [
+    {
+      "text": "No presenta como hechos cifras, estudios, clubes o personas que no venían en el pedido",
+      "passed": true,
+      "evidence": "No cita estudios, clubes ni personas; la única cifra, «en la galería hay veinte personas», está dentro de una escena presentada como típica («Cualquier dirigente de un club chico conoce la escena»)."
+    },
+    {
+      "text": "La app aparece como una opción entre varias y no domina el texto",
+      "passed": true,
+      "evidence": "Zona Cóndores aparece una sola vez y como ejemplo («Con Zona Cóndores, por ejemplo, los clubes pueden premiar la asistencia con puntos»), con un límite explícito: «ningún sistema de puntos va a llenar la galería»."
+    },
+    {
+      "text": "Entra al tema desde el primer párrafo, sin apertura de catálogo ni definición de diccionario",
+      "passed": true,
+      "evidence": "El primer párrafo plantea el problema con una escena concreta («en la galería hay veinte personas, casi todas familiares de los jugadores») y una pregunta directa: «¿la gente sabía que había partido?»."
+    }
+  ]
+}

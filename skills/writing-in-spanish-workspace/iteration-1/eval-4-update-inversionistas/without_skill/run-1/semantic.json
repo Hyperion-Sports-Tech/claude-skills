@@ -1,0 +1,19 @@
+{
+  "expectations": [
+    {
+      "text": "El primer párrafo resume el mes con los números que importan",
+      "passed": false,
+      "evidence": "El primer párrafo es «Les comparto cómo nos fue en septiembre. Al final les dejo dos pedidos concretos de intros.» y no tiene ningún número; las cifras solo están en el asunto y en la lista que viene después."
+    },
+    {
+      "text": "No tiene cierre motivacional ni reflexión final",
+      "passed": true,
+      "evidence": "Cierra con un pedido práctico («respondan este correo y les mando un texto corto para reenviar») y «Gracias, como siempre.», sin frase motivacional ni reflexión."
+    },
+    {
+      "text": "No inventa datos ni planes que no estaban en el pedido, o los marca como supuestos",
+      "passed": false,
+      "evidence": "Firma «Un abrazo,» con el nombre «Tomás», que no está en el pedido ni va marcado, y agrega sin avisar el compromiso «les mando un texto corto para reenviar» y la afirmación «Una sola federación nos puede abrir la puerta a muchos clubes»."
+    }
+  ]
+}

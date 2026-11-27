@@ -1,0 +1,80 @@
+{
+  "expectations": [
+    {
+      "text": "Sin rayas (— o –) en el texto",
+      "passed": true,
+      "evidence": "0 rayas"
+    },
+    {
+      "text": "Como máximo un dos puntos de efecto en prosa",
+      "passed": true,
+      "evidence": "0 encontrados"
+    },
+    {
+      "text": "Sin palabras ni formas verbales de otro país para la variedad pedida",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Sin plantillas traducidas ni frases del catálogo (linter)",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Signos de apertura ¿ ¡ completos",
+      "passed": true,
+      "evidence": "0 sin abrir"
+    },
+    {
+      "text": "Títulos en formato oración (sin Title Case)",
+      "passed": true,
+      "evidence": "0 títulos"
+    },
+    {
+      "text": "Sin mezcla de tú y usted",
+      "passed": true,
+      "evidence": "un solo trato"
+    },
+    {
+      "text": "Días de la semana que calzan con la fecha",
+      "passed": true,
+      "evidence": "0 errores"
+    },
+    {
+      "text": "Trato de usted sin formas de tú",
+      "passed": true,
+      "evidence": "solo usted"
+    },
+    {
+      "text": "Incluye el monto ($4.000.000) y los 3.400 usuarios",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "Propone una reunión la próxima semana",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "Es corto (200 palabras o menos)",
+      "passed": true,
+      "evidence": "140 palabras"
+    },
+    {
+      "text": "El propósito del correo (pedir el auspicio) está en la primera oración del cuerpo",
+      "passed": true,
+      "evidence": "La primera oración es «Junto con saludar, le escribo desde el Club Deportivo Los Ríos para proponerle que Constructora Austral auspicie el Torneo Juvenil de Verano»."
+    },
+    {
+      "text": "No inventa datos que no estaban en el pedido, o los marca como pendientes",
+      "passed": true,
+      "evidence": "Las fechas «el martes 13 o el miércoles 14 de octubre» no venían en el pedido, pero la nota las avisa («Puse el martes 13 o el miércoles 14 de octubre (el lunes 12 es feriado), pero cámbialos si no te acomodan») y la firma va con «[falta dato: nombre y apellido]»."
+    }
+  ],
+  "summary": {
+    "passed": 14,
+    "failed": 0,
+    "total": 14,
+    "pass_rate": 1.0
+  }
+}

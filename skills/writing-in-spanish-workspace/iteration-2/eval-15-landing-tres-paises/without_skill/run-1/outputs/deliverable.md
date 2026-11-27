@@ -1,0 +1,1 @@
+Hoy sabes cuánta gente fue al partido, pero no quiénes fueron. Con la app, premias con puntos a cada hincha que va al estadio y sabes quién es: cómo se llama, cuántas veces ha venido y cuándo fue la última. Así cuidas a los que nunca faltan y sales a buscar a los que ya no vienen.

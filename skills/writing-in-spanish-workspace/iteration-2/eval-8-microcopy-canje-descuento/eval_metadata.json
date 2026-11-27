@@ -1,0 +1,6 @@
+{
+  "eval_id": 8,
+  "eval_name": "microcopy-canje-descuento",
+  "prompt": "Textos para la pantalla de canje de un beneficio en la app: título, descripción corta, botón, mensaje cuando el canje resulta y dos errores (se acabaron los cupos / el socio tiene la cuota atrasada). El beneficio es 30% de descuento en la tienda del club, hay 200 cupos y se canjea con el RUT.",
+  "assertions": []
+}

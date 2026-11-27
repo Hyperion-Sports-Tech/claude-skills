@@ -14,6 +14,8 @@ Tradúcelo cuando existe una palabra en español que la gente sí usa. "Usuario"
 
 **La prueba de la reunión:** si dirías el término en inglés en voz alta frente a un cliente chileno, va en inglés. Si al decirlo sonarías pretencioso, va en español.
 
+**Depende del lector.** Las listas de abajo son para lectores del rubro (inversionistas, gente de marketing, de producto o de tecnología). Con dirigentes y gerentes de club usa sus palabras (sección 6 de `deporte.md`) y explica el mecanismo en vez de nombrarlo en inglés. Con hinchas y socios usa las etiquetas en español de la app (los textos de la app en `canales-cortos.md`): "Iniciar sesión", "Registrarse", "abono", "membresía".
+
 ## Se quedan en inglés
 
 **Negocio y growth**
@@ -23,10 +25,10 @@ white label, growth, churn, onboarding, retention, lead, pipeline, benchmark, pr
 marketing, branding, brand, awareness, engagement, performance, copy, copywriting, storytelling, insight, target, funnel, remarketing, earned media, paid media, community manager, influencer, ambassador, giveaway
 
 **Producto y tecnología**
-app, dashboard, backend, frontend, deploy, feature, bug, release, roadmap, sprint, backlog, endpoint, webhook, API, SDK, login, sign up, push (notification), streaming, hosting, uptime
+app, dashboard, backend, frontend, deploy, feature, bug, release, roadmap, sprint, backlog, endpoint, webhook, API, SDK, push (notification), streaming, hosting, uptime. Solo entre gente de producto: login, sign up
 
 **Fan engagement y deporte**
-fan engagement, fanbase, matchday, membership, tier, drop, merchandising, hype, lineup, highlights, hospitality, ticketing, season pass, meet and greet
+fan engagement, fanbase, tier, drop, merchandising, hype, lineup, highlights, hospitality, ticketing, meet and greet. Solo para lectores del rubro, nunca para hinchas o socios: matchday (en un club, día de partido), membership (membresía), season pass (abono)
 
 **IA**
 AI-native, prompt, fine-tuning, embedding, agent, dataset, machine learning, LLM

@@ -1,0 +1,68 @@
+{
+  "skill_name": "writing-in-spanish",
+  "evals": [
+    {
+      "id": 0,
+      "name": "push-cambio-partido",
+      "prompt": "oye necesito el texto del push y el mensaje para la app avisándoles a los socios que el partido contra Los Robles RC del sábado 17 se cambió al domingo 18 a las 15:30. Misma cancha (Estadio Municipal de La Reina). Los que ya compraron entrada no tienen que hacer nada, les sirve igual. Somos el Club Deportivo Andino, de rugby.",
+      "expected_output": "Push (título y texto cortos) y mensaje para la app en español de Chile, con tú, que diga el cambio de día y hora, la misma cancha y que la entrada sirve igual, sin ritmo entrecortado ni dos puntos de efecto.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "name": "correo-auspicio",
+      "prompt": "Escríbeme un correo para Carolina Fuentes, gerenta de marketing de Constructora Austral (Valdivia). Quiero proponerle que auspicien el Torneo Juvenil de Verano que organiza nuestro club (Club Deportivo Los Ríos) en enero: 12 equipos sub-16 y sub-18 de la zona sur. Les ofrecemos logo en las camisetas de los 12 equipos, presencia de marca en la app del club (3.400 usuarios activos al mes) y un stand en la final. El aporte que pedimos es de $4.000.000. Que sea corto y que cierre proponiendo una reunión la próxima semana.",
+      "expected_output": "Correo formal corto con usted sostenido, saludo con dos puntos, propósito en la primera oración, oferta con los números exactos, el monto y el cierre con propuesta de reunión.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "name": "traduccion-anuncio-en",
+      "prompt": "Traduce esto al español para nuestros usuarios en Chile, va como anuncio en la app:\n\nWe're thrilled to announce that Season Pass holders can now unlock exclusive rewards! Dive into the new Rewards Hub, where every check-in earns you points toward limited-edition merch. Don't miss out — the first 100 fans to redeem get a signed jersey. Let's go!",
+      "expected_output": "Anuncio que suena escrito en Chile y no traducido: sin '¡Tenemos una gran noticia!', sin 'desbloquear', sin 'No te lo pierdas/No te quedes afuera', con hinchas y camiseta, y con los 100 primeros y la camiseta firmada.",
+      "files": []
+    },
+    {
+      "id": 3,
+      "name": "landing-zona-condores",
+      "prompt": "Necesito el texto para la landing de Zona Cóndores (el sitio web). Somos una plataforma para clubes deportivos: cada club tiene su propia app con su marca (white label) donde los hinchas suman puntos por ir a los partidos, completar desafíos y responder trivias, y los canjean por recompensas que define el club. El club ve en un panel quiénes son sus hinchas, quién viene a la cancha y quién paga. Cobramos una mensualidad según el tamaño del club. Ya trabajamos con 3 clubes de rugby en Chile. Necesito: título principal, bajada, 3 secciones de beneficios y un llamado a la acción para agendar una demo.",
+      "expected_output": "Landing B2B para dirigentes de club: título concreto sin clichés, bajada con la mecánica, 3 beneficios con títulos en formato oración, un solo llamado a agendar demo, sin cifras inventadas y sin dos puntos de efecto.",
+      "files": []
+    },
+    {
+      "id": 4,
+      "name": "update-inversionistas",
+      "prompt": "Escríbeme el update mensual para los inversionistas de Zona Cóndores (septiembre). Datos: pasamos de 3 a 5 clubes (entraron dos clubes de fútbol amateur de Santiago), 3.900 hinchas registrados (+46% vs agosto), MRR de $2.150.000 CLP (+38%), churn 0. Lanzamos las trivias en vivo durante los partidos: 31% de los hinchas presentes participó. Problema: el onboarding de los clubes nuevos nos está tomando 3 semanas y queremos bajarlo a 1. Necesitamos ayuda con intros a federaciones de fútbol amateur y a marcas de bebidas deportivas. Runway: 11 meses.",
+      "expected_output": "Update de fundador con el resumen del mes primero, todas las métricas exactas, el problema del onboarding con sus números, los dos pedidos concretos y sin cierre motivacional.",
+      "files": []
+    },
+    {
+      "id": 5,
+      "name": "club-argentino",
+      "prompt": "Arma el mensaje para la app de un club nuevo que sumamos en Argentina, el Club Atlético Ribera de Rosario (básquet). Quieren invitar a los socios a bajar la app y completar su perfil: si lo completan antes del 31 de octubre ganan 200 puntos y entran al sorteo de dos plateas para el clásico. La app se descarga desde el link que les llega por mail.",
+      "expected_output": "Mensaje con voseo argentino consistente (completá, descargá, sumás), sin tú ni chilenismos, con el plazo, los 200 puntos, el sorteo de dos plateas y el link por mail.",
+      "files": []
+    },
+    {
+      "id": 6,
+      "name": "linkedin-fundador",
+      "prompt": "Escríbeme un post para LinkedIn. Soy Tomás, fundador de Zona Cóndores. Quiero contar que terminamos el piloto con 3 clubes de rugby: en 4 meses se registraron 2.100 hinchas, la asistencia promedio subió 18% y uno de los clubes vendió todas las poleras de la temporada en 2 semanas usando los desafíos. Lo que más aprendimos es que los clubes no tenían idea de quiénes eran sus hinchas, solo tenían seguidores en Instagram.",
+      "expected_output": "Post en voz de fundador, con las cifras exactas, sin aforismo ni moraleja impostada, sin pregunta de enganche al final y sin la plantilla cifras-aprendizaje-frase-agradecimiento-pregunta.",
+      "files": []
+    },
+    {
+      "id": 7,
+      "name": "articulo-blog-asistencia",
+      "prompt": "Escribe un artículo para el blog de Zona Cóndores sobre cómo un club amateur puede llevar más hinchas a la cancha. Unas 600 palabras. Lo van a leer dirigentes de clubes chicos de Chile. Puedes mencionar que con la app los clubes pueden premiar la asistencia con puntos, pero que no sea un aviso publicitario.",
+      "expected_output": "Artículo de unas 600 palabras para dirigentes chilenos, sin apertura de catálogo, sin cifras ni estudios inventados, con ejemplos concretos o marcados como hipotéticos, subtítulos en formato oración, sin 'En resumen' ni cierre motivacional.",
+      "files": []
+    },
+    {
+      "id": 8,
+      "name": "bienvenida-sin-pais",
+      "prompt": "Escríbeme el correo de bienvenida para los socios nuevos del club. Que les cuente que en la app pueden ver los partidos, pagar la cuota y sumar puntos, y que cualquier duda la pueden resolver con la secretaría.",
+      "expected_output": "Correo de bienvenida en español de Chile por defecto (sin neutro de doblaje ni formas de España), cálido sin plantillas traducidas, con las tres funciones de la app y la secretaría, y una nota breve si asumió país o datos.",
+      "files": []
+    }
+  ]
+}

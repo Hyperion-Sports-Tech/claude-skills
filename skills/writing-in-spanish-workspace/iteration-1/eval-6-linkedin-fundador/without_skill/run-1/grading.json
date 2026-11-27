@@ -1,0 +1,80 @@
+{
+  "expectations": [
+    {
+      "text": "Sin rayas (— o –) en el texto",
+      "passed": true,
+      "evidence": "0 rayas"
+    },
+    {
+      "text": "Como máximo un dos puntos de efecto en prosa",
+      "passed": true,
+      "evidence": "1 encontrados; Y un seguidor te dice poco[[:]] no sabes cómo se llama, si va a la"
+    },
+    {
+      "text": "Sin palabras ni formas verbales de otro país para la variedad pedida",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Sin plantillas traducidas ni frases del catálogo (linter)",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Signos de apertura ¿ ¡ completos",
+      "passed": true,
+      "evidence": "0 sin abrir"
+    },
+    {
+      "text": "Títulos en formato oración (sin Title Case)",
+      "passed": true,
+      "evidence": "0 títulos"
+    },
+    {
+      "text": "Sin mezcla de tú y usted",
+      "passed": true,
+      "evidence": "un solo trato"
+    },
+    {
+      "text": "Días de la semana que calzan con la fecha",
+      "passed": true,
+      "evidence": "0 errores"
+    },
+    {
+      "text": "Incluye las cifras exactas (3 clubes, 4 meses, 2.100, 18%, 2 semanas)",
+      "passed": true,
+      "evidence": "todas"
+    },
+    {
+      "text": "No termina con una pregunta de enganche",
+      "passed": true,
+      "evidence": "última línea: Si en tu club tampoco saben bien quiénes son sus hinchas, conversemos."
+    },
+    {
+      "text": "Sin emojis como viñetas",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "No tiene aforismos ni frases para enmarcar",
+      "passed": false,
+      "evidence": "Tiene una generalización en párrafo propio, «Y un seguidor te dice poco», y un remate aislado hecho para citarse: «Hoy esos 3 clubes saben quiénes son 2.100 de sus hinchas.»"
+    },
+    {
+      "text": "Suena a una persona contando algo con sus palabras y no a una plantilla de LinkedIn",
+      "passed": false,
+      "evidence": "Sigue la plantilla de LinkedIn: gancho solo en la primera línea, casi una oración por párrafo, remate («Hoy esos 3 clubes saben quiénes son 2.100 de sus hinchas.»), agradecimiento y cierre de venta «Si en tu club tampoco saben bien quiénes son sus hinchas, conversemos.»"
+    },
+    {
+      "text": "No inventa datos que no estaban en el pedido",
+      "passed": true,
+      "evidence": "Las cifras son las del pedido («En 4 meses se registraron 2.100 hinchas», «subió 18%», «vendió todas las poleras de la temporada en 2 semanas») y lo agregado, como «Gracias a los tres por confiar en nosotros», no aporta datos nuevos."
+    }
+  ],
+  "summary": {
+    "passed": 12,
+    "failed": 2,
+    "total": 14,
+    "pass_rate": 0.86
+  }
+}

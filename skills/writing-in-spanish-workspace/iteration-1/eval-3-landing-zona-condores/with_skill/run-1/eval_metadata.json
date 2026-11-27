@@ -1,0 +1,6 @@
+{
+  "eval_id": 3,
+  "eval_name": "landing-zona-condores",
+  "prompt": "Necesito el texto para la landing de Zona Cóndores (el sitio web). Somos una plataforma para clubes deportivos: cada club tiene su propia app con su marca (white label) donde los hinchas suman puntos por ir a los partidos, completar desafíos y responder trivias, y los canjean por recompensas que define el club. El club ve en un panel quiénes son sus hinchas, quién viene a la cancha y quién paga. Cobramos una mensualidad según el tamaño del club. Ya trabajamos con 3 clubes de rugby en Chile. Necesito: título principal, bajada, 3 secciones de beneficios y un llamado a la acción para agendar una demo.",
+  "assertions": []
+}

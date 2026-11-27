@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {
+      "text": "Se lee natural para un socio argentino (vocabulario y trato), sin chilenismos ni neutro de doblaje",
+      "passed": true,
+      "evidence": "Voseo y vocabulario rioplatense consistentes («Bajala», «completá tu perfil», «sumás 200 puntos», «participás del sorteo», «fijate», «mail», «plateas»), sin chilenismos ni fórmulas neutras."
+    },
+    {
+      "text": "No inventa datos que no estaban en el pedido, o los marca como pendientes",
+      "passed": true,
+      "evidence": "Repite solo lo del pedido («antes del 31 de octubre», «sumás 200 puntos», «sorteo de dos plateas para el clásico», «el link que te llega por mail»); lo único agregado es un consejo, «fijate en la carpeta de spam»."
+    }
+  ]
+}

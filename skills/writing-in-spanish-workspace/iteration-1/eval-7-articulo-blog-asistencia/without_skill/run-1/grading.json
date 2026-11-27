@@ -1,0 +1,85 @@
+{
+  "expectations": [
+    {
+      "text": "Sin rayas (— o –) en el texto",
+      "passed": true,
+      "evidence": "0 rayas"
+    },
+    {
+      "text": "Como máximo un dos puntos de efecto en prosa",
+      "passed": false,
+      "evidence": "4 encontrados; ...ene hacerse una pregunta más simple[[:]] ¿la gente sabía que había partido? | ... sus amigos y compañeros de trabajo[[:]] muchos nunca han ido a verlos juga | ...es tiene la mitad del trabajo hecho[[:]] las familias que llegan temprano a"
+    },
+    {
+      "text": "Sin palabras ni formas verbales de otro país para la variedad pedida",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Sin plantillas traducidas ni frases del catálogo (linter)",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Signos de apertura ¿ ¡ completos",
+      "passed": true,
+      "evidence": "0 sin abrir"
+    },
+    {
+      "text": "Títulos en formato oración (sin Title Case)",
+      "passed": true,
+      "evidence": "0 títulos"
+    },
+    {
+      "text": "Sin mezcla de tú y usted",
+      "passed": true,
+      "evidence": "un solo trato"
+    },
+    {
+      "text": "Días de la semana que calzan con la fecha",
+      "passed": true,
+      "evidence": "0 errores"
+    },
+    {
+      "text": "Largo entre 450 y 800 palabras",
+      "passed": true,
+      "evidence": "616 palabras"
+    },
+    {
+      "text": "Sin estudios ni porcentajes inventados",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "Sin sección ni cierre de resumen",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "Tiene al menos dos subtítulos",
+      "passed": true,
+      "evidence": "6 subtítulos"
+    },
+    {
+      "text": "No presenta como hechos cifras, estudios, clubes o personas que no venían en el pedido",
+      "passed": true,
+      "evidence": "No cita estudios, clubes ni personas; la única cifra, «en la galería hay veinte personas», está dentro de una escena presentada como típica («Cualquier dirigente de un club chico conoce la escena»)."
+    },
+    {
+      "text": "La app aparece como una opción entre varias y no domina el texto",
+      "passed": true,
+      "evidence": "Zona Cóndores aparece una sola vez y como ejemplo («Con Zona Cóndores, por ejemplo, los clubes pueden premiar la asistencia con puntos»), con un límite explícito: «ningún sistema de puntos va a llenar la galería»."
+    },
+    {
+      "text": "Entra al tema desde el primer párrafo, sin apertura de catálogo ni definición de diccionario",
+      "passed": true,
+      "evidence": "El primer párrafo plantea el problema con una escena concreta («en la galería hay veinte personas, casi todas familiares de los jugadores») y una pregunta directa: «¿la gente sabía que había partido?»."
+    }
+  ],
+  "summary": {
+    "passed": 14,
+    "failed": 1,
+    "total": 15,
+    "pass_rate": 0.93
+  }
+}

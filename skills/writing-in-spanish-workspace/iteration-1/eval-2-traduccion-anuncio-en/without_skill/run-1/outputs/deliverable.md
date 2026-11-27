@@ -1,0 +1,1 @@
+¡Tenemos una gran noticia! Si tienes el Pase de Temporada, ya puedes desbloquear recompensas exclusivas. Entra al nuevo Centro de Recompensas: cada check-in te suma puntos para canjear por productos oficiales de edición limitada. ¡Que no te pille la micro! Los primeros 100 hinchas en canjear se llevan una camiseta autografiada. ¡Vamos con todo!

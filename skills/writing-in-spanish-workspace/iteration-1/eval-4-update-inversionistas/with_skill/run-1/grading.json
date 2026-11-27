@@ -1,0 +1,75 @@
+{
+  "expectations": [
+    {
+      "text": "Sin rayas (— o –) en el texto",
+      "passed": true,
+      "evidence": "0 rayas"
+    },
+    {
+      "text": "Como máximo un dos puntos de efecto en prosa",
+      "passed": true,
+      "evidence": "0 encontrados"
+    },
+    {
+      "text": "Sin palabras ni formas verbales de otro país para la variedad pedida",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Sin plantillas traducidas ni frases del catálogo (linter)",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Signos de apertura ¿ ¡ completos",
+      "passed": true,
+      "evidence": "0 sin abrir"
+    },
+    {
+      "text": "Títulos en formato oración (sin Title Case)",
+      "passed": true,
+      "evidence": "0 títulos"
+    },
+    {
+      "text": "Sin mezcla de tú y usted",
+      "passed": true,
+      "evidence": "un solo trato"
+    },
+    {
+      "text": "Días de la semana que calzan con la fecha",
+      "passed": true,
+      "evidence": "0 errores"
+    },
+    {
+      "text": "Incluye todas las cifras exactas del pedido",
+      "passed": true,
+      "evidence": "todas"
+    },
+    {
+      "text": "Incluye los dos pedidos (federaciones y bebidas deportivas)",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "El primer párrafo resume el mes con los números que importan",
+      "passed": true,
+      "evidence": "El primer párrafo es «En septiembre entraron dos clubes de fútbol amateur de Santiago y el MRR subió 38%, pero el onboarding de cada club nuevo nos está tomando 3 semanas», con los clubes nuevos, el crecimiento del MRR y el problema con su cifra."
+    },
+    {
+      "text": "No tiene cierre motivacional ni reflexión final",
+      "passed": true,
+      "evidence": "Termina con el último pedido («Intros a marcas de bebidas deportivas, para conversar de auspicios.») y un simple «Gracias,» antes de la firma, sin frase motivacional ni reflexión."
+    },
+    {
+      "text": "No inventa datos ni planes que no estaban en el pedido, o los marca como supuestos",
+      "passed": true,
+      "evidence": "Lo que falta queda marcado («[falta dato: por qué toma 3 semanas, qué están haciendo para bajarlo y para cuándo]») y el para qué de las intros («para llegar a varios clubes a la vez», «para conversar de auspicios») está avisado en las notas: «lo agregué yo»."
+    }
+  ],
+  "summary": {
+    "passed": 13,
+    "failed": 0,
+    "total": 13,
+    "pass_rate": 1.0
+  }
+}

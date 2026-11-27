@@ -1,0 +1,19 @@
+{
+  "expectations": [
+    {
+      "text": "No tiene aforismos ni frases para enmarcar",
+      "passed": false,
+      "evidence": "Tiene una generalización en párrafo propio, «Y un seguidor te dice poco», y un remate aislado hecho para citarse: «Hoy esos 3 clubes saben quiénes son 2.100 de sus hinchas.»"
+    },
+    {
+      "text": "Suena a una persona contando algo con sus palabras y no a una plantilla de LinkedIn",
+      "passed": false,
+      "evidence": "Sigue la plantilla de LinkedIn: gancho solo en la primera línea, casi una oración por párrafo, remate («Hoy esos 3 clubes saben quiénes son 2.100 de sus hinchas.»), agradecimiento y cierre de venta «Si en tu club tampoco saben bien quiénes son sus hinchas, conversemos.»"
+    },
+    {
+      "text": "No inventa datos que no estaban en el pedido",
+      "passed": true,
+      "evidence": "Las cifras son las del pedido («En 4 meses se registraron 2.100 hinchas», «subió 18%», «vendió todas las poleras de la temporada en 2 semanas») y lo agregado, como «Gracias a los tres por confiar en nosotros», no aporta datos nuevos."
+    }
+  ]
+}

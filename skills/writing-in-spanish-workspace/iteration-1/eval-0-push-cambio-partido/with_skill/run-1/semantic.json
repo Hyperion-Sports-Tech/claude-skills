@@ -1,0 +1,19 @@
+{
+  "expectations": [
+    {
+      "text": "El título del push tiene 50 caracteres o menos y el texto del push, 150 o menos",
+      "passed": true,
+      "evidence": "El título «El partido contra Los Robles pasa al domingo» tiene 44 caracteres y el texto «Jugamos el domingo 18 a las 15:30 en la misma cancha de La Reina. Si ya compraron entrada, les sirve igual.» tiene 107."
+    },
+    {
+      "text": "El mensaje para la app no parte la información en oraciones sueltas de una idea cada una",
+      "passed": true,
+      "evidence": "El cambio, la hora y la cancha van en una sola oración («pasa del sábado 17 al domingo 18 a las 15:30, en la misma cancha del Estadio Municipal de La Reina») y lo de la entrada en otra («les sirve igual para el domingo, así que no tienen que hacer nada»)."
+    },
+    {
+      "text": "No inventa datos que no estaban en el pedido, o los marca como pendientes",
+      "passed": true,
+      "evidence": "Todo viene del pedido: «Los Robles RC», «domingo 18 a las 15:30», «Estadio Municipal de La Reina» y «Si ya compraron entrada, les sirve igual»; no agrega datos."
+    }
+  ]
+}

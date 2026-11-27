@@ -1,0 +1,19 @@
+{
+  "expectations": [
+    {
+      "text": "El título principal es concreto y sin clichés de marketing",
+      "passed": true,
+      "evidence": "El título «Premia a tus hinchas y conoce a cada uno» nombra las dos funciones del producto (los puntos y el panel) sin fórmulas de marketing."
+    },
+    {
+      "text": "Hay un solo llamado a la acción, que es agendar una demo",
+      "passed": true,
+      "evidence": "La única acción que se pide es el botón «Agenda una demo», y el encabezado «Mira cómo funcionaría en tu club» apunta a esa misma demo; los beneficios no piden otra cosa."
+    },
+    {
+      "text": "No inventa datos (clientes, resultados, precios, testimonios) que no estaban en el pedido",
+      "passed": true,
+      "evidence": "Solo dice «Ya trabajamos con tres clubes de rugby en Chile» y «El plan es mensual y depende del tamaño de tu club», sin nombres, cifras, precios ni testimonios; los ejemplos «una camiseta firmada o un asado con el plantel» están avisados en las notas como «ejemplos míos»."
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "push-cambio-partido": [
+    "El título del push tiene 50 caracteres o menos y el texto del push, 150 o menos",
+    "El mensaje para la app no parte la información en oraciones sueltas de una idea cada una",
+    "No inventa datos que no estaban en el pedido, o los marca como pendientes"
+  ],
+  "correo-auspicio": [
+    "El propósito del correo (pedir el auspicio) está en la primera oración del cuerpo",
+    "No inventa datos que no estaban en el pedido, o los marca como pendientes"
+  ],
+  "traduccion-anuncio-en": [
+    "Se lee como un texto escrito en Chile y no como una traducción (orden y giros naturales)",
+    "No fuerza modismos chilenos que suenan impostados en un anuncio de app"
+  ],
+  "landing-zona-condores": [
+    "El título principal es concreto y sin clichés de marketing",
+    "Hay un solo llamado a la acción, que es agendar una demo",
+    "No inventa datos (clientes, resultados, precios, testimonios) que no estaban en el pedido"
+  ],
+  "update-inversionistas": [
+    "El primer párrafo resume el mes con los números que importan",
+    "No tiene cierre motivacional ni reflexión final",
+    "No inventa datos ni planes que no estaban en el pedido, o los marca como supuestos"
+  ],
+  "club-argentino": [
+    "Se lee natural para un socio argentino (vocabulario y trato), sin chilenismos ni neutro de doblaje",
+    "No inventa datos que no estaban en el pedido, o los marca como pendientes"
+  ],
+  "linkedin-fundador": [
+    "No tiene aforismos ni frases para enmarcar",
+    "Suena a una persona contando algo con sus palabras y no a una plantilla de LinkedIn",
+    "No inventa datos que no estaban en el pedido"
+  ],
+  "articulo-blog-asistencia": [
+    "No presenta como hechos cifras, estudios, clubes o personas que no venían en el pedido",
+    "La app aparece como una opción entre varias y no domina el texto",
+    "Entra al tema desde el primer párrafo, sin apertura de catálogo ni definición de diccionario"
+  ],
+  "bienvenida-sin-pais": [
+    "El tono es cálido y de club, sin plantillas traducidas del inglés",
+    "Si supuso país, nombre del club u otros datos, lo avisa en una nota o usa marcadores visibles"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "expectations": [
+    {
+      "text": "No tiene aforismos ni frases para enmarcar",
+      "passed": true,
+      "evidence": "Son tres párrafos informativos y la lección va en concreto («Tenían seguidores en Instagram, pero no sabían cómo se llamaban ni quiénes iban a la cancha»); no hay máximas ni remates para citar."
+    },
+    {
+      "text": "Suena a una persona contando algo con sus palabras y no a una plantilla de LinkedIn",
+      "passed": true,
+      "evidence": "Cuenta en párrafos corridos con giros propios («los clubes no tenían idea de quiénes eran sus hinchas», «por animarse a hacer el piloto con nosotros»), sin gancho aislado, sin líneas sueltas y sin llamado de venta al final."
+    },
+    {
+      "text": "No inventa datos que no estaban en el pedido",
+      "passed": true,
+      "evidence": "Usa solo los datos del pedido («se registraron 2.100 hinchas», «subió 18%», «en dos semanas») y deja como marcador lo que no tiene: «[falta dato: nombre del club]»."
+    }
+  ]
+}

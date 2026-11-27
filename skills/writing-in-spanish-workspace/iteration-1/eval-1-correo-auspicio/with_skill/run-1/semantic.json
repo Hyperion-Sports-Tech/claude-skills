@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {
+      "text": "El propósito del correo (pedir el auspicio) está en la primera oración del cuerpo",
+      "passed": true,
+      "evidence": "La primera oración es «Junto con saludar, le escribo desde el Club Deportivo Los Ríos para proponerle que Constructora Austral auspicie el Torneo Juvenil de Verano»."
+    },
+    {
+      "text": "No inventa datos que no estaban en el pedido, o los marca como pendientes",
+      "passed": true,
+      "evidence": "Las fechas «el martes 13 o el miércoles 14 de octubre» no venían en el pedido, pero la nota las avisa («Puse el martes 13 o el miércoles 14 de octubre (el lunes 12 es feriado), pero cámbialos si no te acomodan») y la firma va con «[falta dato: nombre y apellido]»."
+    }
+  ]
+}

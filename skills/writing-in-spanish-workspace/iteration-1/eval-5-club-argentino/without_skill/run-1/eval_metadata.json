@@ -1,0 +1,6 @@
+{
+  "eval_id": 5,
+  "eval_name": "club-argentino",
+  "prompt": "Arma el mensaje para la app de un club nuevo que sumamos en Argentina, el Club Atlético Ribera de Rosario (básquet). Quieren invitar a los socios a bajar la app y completar su perfil: si lo completan antes del 31 de octubre ganan 200 puntos y entran al sorteo de dos plateas para el clásico. La app se descarga desde el link que les llega por mail.",
+  "assertions": []
+}

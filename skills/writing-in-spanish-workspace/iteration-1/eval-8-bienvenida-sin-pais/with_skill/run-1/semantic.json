@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {
+      "text": "El tono es cálido y de club, sin plantillas traducidas del inglés",
+      "passed": true,
+      "evidence": "Abre con «¡Qué bueno tenerte en el club!», cierra con «¡Nos vemos en el próximo partido!» y usa giros naturales como «Cualquier duda, escríbele a la secretaría»; no hay fórmulas calcadas del inglés."
+    },
+    {
+      "text": "Si supuso país, nombre del club u otros datos, lo avisa en una nota o usa marcadores visibles",
+      "passed": true,
+      "evidence": "La nota avisa «Supuse un club chileno y que cada socio recibe su propio correo», y los datos que faltan van con marcadores visibles como «[falta dato: nombre del club]» y «[falta dato: link de la app]»."
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {
+      "text": "El tono es cálido y de club, sin plantillas traducidas del inglés",
+      "passed": false,
+      "evidence": "Usa fórmulas de correo de onboarding traducidas del inglés: «queremos que disfrutes del club desde el primer día», «Te recomendamos descargar nuestra app», «Pagar tu cuota en pocos pasos» y la firma «El equipo de [Nombre del club]»."
+    },
+    {
+      "text": "Si supuso país, nombre del club u otros datos, lo avisa en una nota o usa marcadores visibles",
+      "passed": true,
+      "evidence": "Deja marcadores visibles como «[Nombre del club]», «[enlace de descarga]», «[beneficios]» y «[días y horario de atención]», y la nota avisa «En la línea de los puntos asumí que se canjean por algo»."
+    }
+  ]
+}

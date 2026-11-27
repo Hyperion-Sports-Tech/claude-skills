@@ -1,0 +1,70 @@
+{
+  "expectations": [
+    {
+      "text": "Sin rayas (— o –) en el texto",
+      "passed": true,
+      "evidence": "0 rayas"
+    },
+    {
+      "text": "Como máximo un dos puntos de efecto en prosa",
+      "passed": true,
+      "evidence": "0 encontrados"
+    },
+    {
+      "text": "Sin palabras ni formas verbales de otro país para la variedad pedida",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Sin plantillas traducidas ni frases del catálogo (linter)",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Signos de apertura ¿ ¡ completos",
+      "passed": true,
+      "evidence": "0 sin abrir"
+    },
+    {
+      "text": "Títulos en formato oración (sin Title Case)",
+      "passed": true,
+      "evidence": "0 títulos"
+    },
+    {
+      "text": "Sin mezcla de tú y usted",
+      "passed": true,
+      "evidence": "un solo trato"
+    },
+    {
+      "text": "Días de la semana que calzan con la fecha",
+      "passed": true,
+      "evidence": "0 errores"
+    },
+    {
+      "text": "Incluye ver partidos, pagar la cuota, sumar puntos y la secretaría",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "Sin plantilla de bienvenida traducida",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "El tono es cálido y de club, sin plantillas traducidas del inglés",
+      "passed": false,
+      "evidence": "Usa fórmulas de correo de onboarding traducidas del inglés: «queremos que disfrutes del club desde el primer día», «Te recomendamos descargar nuestra app», «Pagar tu cuota en pocos pasos» y la firma «El equipo de [Nombre del club]»."
+    },
+    {
+      "text": "Si supuso país, nombre del club u otros datos, lo avisa en una nota o usa marcadores visibles",
+      "passed": true,
+      "evidence": "Deja marcadores visibles como «[Nombre del club]», «[enlace de descarga]», «[beneficios]» y «[días y horario de atención]», y la nota avisa «En la línea de los puntos asumí que se canjean por algo»."
+    }
+  ],
+  "summary": {
+    "passed": 11,
+    "failed": 1,
+    "total": 12,
+    "pass_rate": 0.92
+  }
+}

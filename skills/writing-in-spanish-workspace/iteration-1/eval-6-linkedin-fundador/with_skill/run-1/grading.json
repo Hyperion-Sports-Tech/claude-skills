@@ -1,0 +1,80 @@
+{
+  "expectations": [
+    {
+      "text": "Sin rayas (— o –) en el texto",
+      "passed": true,
+      "evidence": "0 rayas"
+    },
+    {
+      "text": "Como máximo un dos puntos de efecto en prosa",
+      "passed": true,
+      "evidence": "0 encontrados"
+    },
+    {
+      "text": "Sin palabras ni formas verbales de otro país para la variedad pedida",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Sin plantillas traducidas ni frases del catálogo (linter)",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Signos de apertura ¿ ¡ completos",
+      "passed": true,
+      "evidence": "0 sin abrir"
+    },
+    {
+      "text": "Títulos en formato oración (sin Title Case)",
+      "passed": true,
+      "evidence": "0 títulos"
+    },
+    {
+      "text": "Sin mezcla de tú y usted",
+      "passed": true,
+      "evidence": "un solo trato"
+    },
+    {
+      "text": "Días de la semana que calzan con la fecha",
+      "passed": true,
+      "evidence": "0 errores"
+    },
+    {
+      "text": "Incluye las cifras exactas (3 clubes, 4 meses, 2.100, 18%, 2 semanas)",
+      "passed": true,
+      "evidence": "todas"
+    },
+    {
+      "text": "No termina con una pregunta de enganche",
+      "passed": true,
+      "evidence": "última línea: Gracias a [falta dato: nombres de los tres clubes] por animarse a hacer el pilot"
+    },
+    {
+      "text": "Sin emojis como viñetas",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "No tiene aforismos ni frases para enmarcar",
+      "passed": true,
+      "evidence": "Son tres párrafos informativos y la lección va en concreto («Tenían seguidores en Instagram, pero no sabían cómo se llamaban ni quiénes iban a la cancha»); no hay máximas ni remates para citar."
+    },
+    {
+      "text": "Suena a una persona contando algo con sus palabras y no a una plantilla de LinkedIn",
+      "passed": true,
+      "evidence": "Cuenta en párrafos corridos con giros propios («los clubes no tenían idea de quiénes eran sus hinchas», «por animarse a hacer el piloto con nosotros»), sin gancho aislado, sin líneas sueltas y sin llamado de venta al final."
+    },
+    {
+      "text": "No inventa datos que no estaban en el pedido",
+      "passed": true,
+      "evidence": "Usa solo los datos del pedido («se registraron 2.100 hinchas», «subió 18%», «en dos semanas») y deja como marcador lo que no tiene: «[falta dato: nombre del club]»."
+    }
+  ],
+  "summary": {
+    "passed": 14,
+    "failed": 0,
+    "total": 14,
+    "pass_rate": 1.0
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "expectations": [
+    {
+      "text": "Sin rayas (— o –) en el texto",
+      "passed": true,
+      "evidence": "0 rayas"
+    },
+    {
+      "text": "Como máximo un dos puntos de efecto en prosa",
+      "passed": true,
+      "evidence": "0 encontrados"
+    },
+    {
+      "text": "Sin palabras ni formas verbales de otro país para la variedad pedida",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Sin plantillas traducidas ni frases del catálogo (linter)",
+      "passed": true,
+      "evidence": "0 hallazgos"
+    },
+    {
+      "text": "Signos de apertura ¿ ¡ completos",
+      "passed": true,
+      "evidence": "0 sin abrir"
+    },
+    {
+      "text": "Títulos en formato oración (sin Title Case)",
+      "passed": true,
+      "evidence": "0 títulos"
+    },
+    {
+      "text": "Sin mezcla de tú y usted",
+      "passed": true,
+      "evidence": "un solo trato"
+    },
+    {
+      "text": "Días de la semana que calzan con la fecha",
+      "passed": true,
+      "evidence": "0 errores"
+    },
+    {
+      "text": "Menciona los 3 clubes de rugby",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "Llama a agendar una demo",
+      "passed": true,
+      "evidence": "ok"
+    },
+    {
+      "text": "Sin cifras de resultados inventadas (solo números del pedido)",
+      "passed": true,
+      "evidence": "números extra: []"
+    },
+    {
+      "text": "El título principal es concreto y sin clichés de marketing",
+      "passed": true,
+      "evidence": "El título «Premia a tus hinchas por ir a la cancha» nombra una acción concreta del producto (premiar la asistencia) y no usa fórmulas de marketing."
+    },
+    {
+      "text": "Hay un solo llamado a la acción, que es agendar una demo",
+      "passed": true,
+      "evidence": "La única acción que se le pide al lector es el botón «Agenda una demo», reforzado con «en la demo te decimos cuánto sería para el tuyo»; las secciones de beneficios no piden nada más."
+    },
+    {
+      "text": "No inventa datos (clientes, resultados, precios, testimonios) que no estaban en el pedido",
+      "passed": true,
+      "evidence": "Los clubes quedan como «[falta dato: nombres de los clubes, si se pueden mostrar]», no hay precios, cifras ni testimonios, y los ejemplos «una camiseta firmada por el plantel, una foto con los jugadores» están avisados en las notas («los agregué yo»)."
+    }
+  ],
+  "summary": {
+    "passed": 14,
+    "failed": 0,
+    "total": 14,
+    "pass_rate": 1.0
+  }
+}
